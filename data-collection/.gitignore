@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# AWS SAM
+.aws-sam/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+*accessKeys.csv
+*credentials.csv
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
