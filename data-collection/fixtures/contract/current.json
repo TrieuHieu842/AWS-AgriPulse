@@ -1,0 +1,23 @@
+
+{
+    "PK": "WEATHER#dl-bmt#CURRENT",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "regionId": "dak-lak",
+    "marketRegionId": "dak-lak",
+    "weatherRegionId": "dl-bmt",
+    "dataType": "CURRENT",
+    "source": "open-meteo",
+    "snapshotId": "sample-01",
+    "fetchedAt": "2026-12-06T08:05:00Z",
+    "validTime": "2026-12-06T08:00:00Z",
+    "modelRunAt": null,
+    "weather": {
+        "temperatureC": 29.7,
+        "humidityPct": 63,
+        "precipitationMm": 0,
+        "weatherCode": 0,
+        "windSpeedKmh": 5.6
+    }
+}
