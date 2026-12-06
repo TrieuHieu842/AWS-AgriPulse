@@ -27,3 +27,6 @@ credentials
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Locally collected market data
+local_data/
