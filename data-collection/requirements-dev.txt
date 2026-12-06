@@ -1,3 +1,8 @@
+-r src/requirements.txt
+pytest
+responses
+moto[dynamodb]
+
 requests
 beautifulsoup4
 boto3
