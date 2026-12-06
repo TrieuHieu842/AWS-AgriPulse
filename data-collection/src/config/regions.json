@@ -1,0 +1,33 @@
+
+[
+    {
+        "weatherRegionId": "dl-bmt",
+        "name": "Buôn Ma Thuột",
+        "latitude": 12.67,
+        "longitude": 108.04
+    },
+    {
+        "weatherRegionId": "dl-bh",
+        "name": "Buôn Hồ",
+        "latitude": 12.92,
+        "longitude": 108.27
+    },
+    {
+        "weatherRegionId": "dn-gn",
+        "name": "Gia Nghĩa",
+        "latitude": 12.00,
+        "longitude": 107.69
+    },
+    {
+        "weatherRegionId": "ld-dl",
+        "name": "Di Linh",
+        "latitude": 11.58,
+        "longitude": 108.08
+    },
+    {
+        "weatherRegionId": "gl-pl",
+        "name": "Pleiku",
+        "latitude": 13.98,
+        "longitude": 108.00
+    }
+]
