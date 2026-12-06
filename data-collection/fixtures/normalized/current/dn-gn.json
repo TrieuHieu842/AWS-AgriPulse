@@ -1,0 +1,30 @@
+{
+    "PK": "WEATHER#dn-gn#CURRENT",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "weatherRegionId": "dn-gn",
+    "marketRegionId": "dak-nong",
+    "dataType": "CURRENT",
+    "source": "open-meteo",
+    "snapshotId": "3ab9ead8d87710ec7ae960a87cbfa284fc8f99debd8e0a1536e2933cfd20059b",
+    "fetchedAt": "2026-12-06T09:16:02.663472Z",
+    "validTime": "2026-12-06T09:15:00Z",
+    "modelRunAt": null,
+    "intervalSeconds": 900,
+    "requestedLocation": {
+        "latitude": 12.0,
+        "longitude": 107.69
+    },
+    "returnedLocation": {
+        "latitude": 11.98594,
+        "longitude": 107.693
+    },
+    "weather": {
+        "temperatureC": 26.7,
+        "humidityPct": 73,
+        "precipitationMm": 0.03,
+        "windSpeedKmh": 11.7,
+        "weatherCode": 51
+    }
+}

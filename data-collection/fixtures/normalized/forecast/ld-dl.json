@@ -1,0 +1,1589 @@
+{
+    "PK": "WEATHER#ld-dl#FORECAST",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "weatherRegionId": "ld-dl",
+    "marketRegionId": "lam-dong",
+    "dataType": "FORECAST",
+    "source": "open-meteo",
+    "model": "gfs_seamless",
+    "snapshotId": "681cf8f61576187ccb408dc4eacb9dbd0a7626c67c28da308641226bc4c26041",
+    "fetchedAt": "2026-12-06T09:19:02.361599Z",
+    "modelRunAt": null,
+    "validFrom": "2026-12-06T00:00:00Z",
+    "validTo": "2026-12-12T23:00:00Z",
+    "requestedLocation": {
+        "latitude": 11.58,
+        "longitude": 108.08
+    },
+    "returnedLocation": {
+        "latitude": 11.539215,
+        "longitude": 108.046875
+    },
+    "hourly": [
+        {
+            "temperatureC": 19.7,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.1,
+            "weatherCode": 2,
+            "validTime": "2026-12-06T00:00:00Z"
+        },
+        {
+            "temperatureC": 22.2,
+            "humidityPct": 85,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 10,
+            "windSpeedKmh": 3.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-06T01:00:00Z"
+        },
+        {
+            "temperatureC": 25.1,
+            "humidityPct": 69,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 25,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-06T02:00:00Z"
+        },
+        {
+            "temperatureC": 27.0,
+            "humidityPct": 60,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 42,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 2,
+            "validTime": "2026-12-06T03:00:00Z"
+        },
+        {
+            "temperatureC": 28.3,
+            "humidityPct": 54,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 61,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 51,
+            "validTime": "2026-12-06T04:00:00Z"
+        },
+        {
+            "temperatureC": 27.1,
+            "humidityPct": 63,
+            "precipitationMm": 0.4,
+            "rainProbabilityPct": 82,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 51,
+            "validTime": "2026-12-06T05:00:00Z"
+        },
+        {
+            "temperatureC": 24.2,
+            "humidityPct": 88,
+            "precipitationMm": 0.8,
+            "rainProbabilityPct": 97,
+            "windSpeedKmh": 7.2,
+            "weatherCode": 53,
+            "validTime": "2026-12-06T06:00:00Z"
+        },
+        {
+            "temperatureC": 22.6,
+            "humidityPct": 95,
+            "precipitationMm": 1.1,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 4.8,
+            "weatherCode": 55,
+            "validTime": "2026-12-06T07:00:00Z"
+        },
+        {
+            "temperatureC": 22.5,
+            "humidityPct": 95,
+            "precipitationMm": 1.1,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 55,
+            "validTime": "2026-12-06T08:00:00Z"
+        },
+        {
+            "temperatureC": 21.5,
+            "humidityPct": 96,
+            "precipitationMm": 1.0,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 3.2,
+            "weatherCode": 55,
+            "validTime": "2026-12-06T09:00:00Z"
+        },
+        {
+            "temperatureC": 20.9,
+            "humidityPct": 97,
+            "precipitationMm": 0.6,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 3.3,
+            "weatherCode": 53,
+            "validTime": "2026-12-06T10:00:00Z"
+        },
+        {
+            "temperatureC": 20.3,
+            "humidityPct": 98,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 3.1,
+            "weatherCode": 51,
+            "validTime": "2026-12-06T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.8,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 97,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T12:00:00Z"
+        },
+        {
+            "temperatureC": 19.7,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 74,
+            "windSpeedKmh": 1.4,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T13:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 43,
+            "windSpeedKmh": 1.8,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T14:00:00Z"
+        },
+        {
+            "temperatureC": 19.4,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 19,
+            "windSpeedKmh": 1.8,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T15:00:00Z"
+        },
+        {
+            "temperatureC": 19.2,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 9,
+            "windSpeedKmh": 2.0,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T16:00:00Z"
+        },
+        {
+            "temperatureC": 19.1,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 7,
+            "windSpeedKmh": 0.8,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T17:00:00Z"
+        },
+        {
+            "temperatureC": 18.9,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 6,
+            "windSpeedKmh": 0.7,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T18:00:00Z"
+        },
+        {
+            "temperatureC": 18.8,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 4,
+            "windSpeedKmh": 1.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-06T19:00:00Z"
+        },
+        {
+            "temperatureC": 18.6,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 1.6,
+            "weatherCode": 1,
+            "validTime": "2026-12-06T20:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 2.5,
+            "weatherCode": 2,
+            "validTime": "2026-12-06T21:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 2.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-06T22:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 2,
+            "validTime": "2026-12-06T23:00:00Z"
+        },
+        {
+            "temperatureC": 20.0,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 2.4,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T00:00:00Z"
+        },
+        {
+            "temperatureC": 22.0,
+            "humidityPct": 90,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 18,
+            "windSpeedKmh": 2.7,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T01:00:00Z"
+        },
+        {
+            "temperatureC": 25.1,
+            "humidityPct": 73,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 39,
+            "windSpeedKmh": 2.6,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T02:00:00Z"
+        },
+        {
+            "temperatureC": 27.2,
+            "humidityPct": 62,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 58,
+            "windSpeedKmh": 1.9,
+            "weatherCode": 51,
+            "validTime": "2026-12-07T03:00:00Z"
+        },
+        {
+            "temperatureC": 26.4,
+            "humidityPct": 71,
+            "precipitationMm": 0.7,
+            "rainProbabilityPct": 75,
+            "windSpeedKmh": 3.3,
+            "weatherCode": 53,
+            "validTime": "2026-12-07T04:00:00Z"
+        },
+        {
+            "temperatureC": 24.0,
+            "humidityPct": 92,
+            "precipitationMm": 1.6,
+            "rainProbabilityPct": 90,
+            "windSpeedKmh": 6.1,
+            "weatherCode": 95,
+            "validTime": "2026-12-07T05:00:00Z"
+        },
+        {
+            "temperatureC": 23.7,
+            "humidityPct": 93,
+            "precipitationMm": 1.7,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 5.4,
+            "weatherCode": 95,
+            "validTime": "2026-12-07T06:00:00Z"
+        },
+        {
+            "temperatureC": 23.8,
+            "humidityPct": 92,
+            "precipitationMm": 1.9,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 5.2,
+            "weatherCode": 95,
+            "validTime": "2026-12-07T07:00:00Z"
+        },
+        {
+            "temperatureC": 23.6,
+            "humidityPct": 93,
+            "precipitationMm": 1.6,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 95,
+            "validTime": "2026-12-07T08:00:00Z"
+        },
+        {
+            "temperatureC": 23.1,
+            "humidityPct": 93,
+            "precipitationMm": 1.2,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 55,
+            "validTime": "2026-12-07T09:00:00Z"
+        },
+        {
+            "temperatureC": 21.3,
+            "humidityPct": 98,
+            "precipitationMm": 1.6,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 80,
+            "validTime": "2026-12-07T10:00:00Z"
+        },
+        {
+            "temperatureC": 20.2,
+            "humidityPct": 99,
+            "precipitationMm": 1.1,
+            "rainProbabilityPct": 100,
+            "windSpeedKmh": 4.1,
+            "weatherCode": 55,
+            "validTime": "2026-12-07T11:00:00Z"
+        },
+        {
+            "temperatureC": 20.0,
+            "humidityPct": 99,
+            "precipitationMm": 0.4,
+            "rainProbabilityPct": 97,
+            "windSpeedKmh": 3.6,
+            "weatherCode": 51,
+            "validTime": "2026-12-07T12:00:00Z"
+        },
+        {
+            "temperatureC": 20.0,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 76,
+            "windSpeedKmh": 2.9,
+            "weatherCode": 2,
+            "validTime": "2026-12-07T13:00:00Z"
+        },
+        {
+            "temperatureC": 19.9,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 48,
+            "windSpeedKmh": 2.5,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T14:00:00Z"
+        },
+        {
+            "temperatureC": 19.7,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 26,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T15:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 15,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T16:00:00Z"
+        },
+        {
+            "temperatureC": 19.4,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 10,
+            "windSpeedKmh": 1.8,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T17:00:00Z"
+        },
+        {
+            "temperatureC": 19.1,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 6,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T18:00:00Z"
+        },
+        {
+            "temperatureC": 18.9,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 2.0,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T19:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 2.3,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T20:00:00Z"
+        },
+        {
+            "temperatureC": 18.6,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 2.8,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T21:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 2.7,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T22:00:00Z"
+        },
+        {
+            "temperatureC": 18.4,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 2.9,
+            "weatherCode": 1,
+            "validTime": "2026-12-07T23:00:00Z"
+        },
+        {
+            "temperatureC": 19.9,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 2.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T00:00:00Z"
+        },
+        {
+            "temperatureC": 21.8,
+            "humidityPct": 91,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 1.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T01:00:00Z"
+        },
+        {
+            "temperatureC": 24.8,
+            "humidityPct": 74,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 4,
+            "windSpeedKmh": 2.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T02:00:00Z"
+        },
+        {
+            "temperatureC": 27.3,
+            "humidityPct": 60,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 10,
+            "windSpeedKmh": 3.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T03:00:00Z"
+        },
+        {
+            "temperatureC": 28.5,
+            "humidityPct": 53,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 22,
+            "windSpeedKmh": 5.2,
+            "weatherCode": 2,
+            "validTime": "2026-12-08T04:00:00Z"
+        },
+        {
+            "temperatureC": 28.9,
+            "humidityPct": 51,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 37,
+            "windSpeedKmh": 6.3,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T05:00:00Z"
+        },
+        {
+            "temperatureC": 28.9,
+            "humidityPct": 51,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 52,
+            "windSpeedKmh": 7.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T06:00:00Z"
+        },
+        {
+            "temperatureC": 26.5,
+            "humidityPct": 65,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 68,
+            "windSpeedKmh": 6.6,
+            "weatherCode": 51,
+            "validTime": "2026-12-08T07:00:00Z"
+        },
+        {
+            "temperatureC": 25.8,
+            "humidityPct": 70,
+            "precipitationMm": 0.2,
+            "rainProbabilityPct": 83,
+            "windSpeedKmh": 6.8,
+            "weatherCode": 51,
+            "validTime": "2026-12-08T08:00:00Z"
+        },
+        {
+            "temperatureC": 24.7,
+            "humidityPct": 77,
+            "precipitationMm": 0.2,
+            "rainProbabilityPct": 87,
+            "windSpeedKmh": 7.6,
+            "weatherCode": 51,
+            "validTime": "2026-12-08T09:00:00Z"
+        },
+        {
+            "temperatureC": 22.2,
+            "humidityPct": 89,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 70,
+            "windSpeedKmh": 6.8,
+            "weatherCode": 51,
+            "validTime": "2026-12-08T10:00:00Z"
+        },
+        {
+            "temperatureC": 19.8,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 42,
+            "windSpeedKmh": 5.1,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.2,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 19,
+            "windSpeedKmh": 4.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-08T12:00:00Z"
+        },
+        {
+            "temperatureC": 18.9,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 8,
+            "windSpeedKmh": 3.4,
+            "weatherCode": 1,
+            "validTime": "2026-12-08T13:00:00Z"
+        },
+        {
+            "temperatureC": 18.8,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 3.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-08T14:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.8,
+            "weatherCode": 1,
+            "validTime": "2026-12-08T15:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.4,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T16:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 2,
+            "windSpeedKmh": 2.9,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T17:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 99,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 2.2,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T18:00:00Z"
+        },
+        {
+            "temperatureC": 18.3,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 2,
+            "windSpeedKmh": 2.5,
+            "weatherCode": 2,
+            "validTime": "2026-12-08T19:00:00Z"
+        },
+        {
+            "temperatureC": 18.1,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 2.9,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T20:00:00Z"
+        },
+        {
+            "temperatureC": 17.8,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-08T21:00:00Z"
+        },
+        {
+            "temperatureC": 17.5,
+            "humidityPct": 96,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.4,
+            "weatherCode": 2,
+            "validTime": "2026-12-08T22:00:00Z"
+        },
+        {
+            "temperatureC": 17.3,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.2,
+            "weatherCode": 2,
+            "validTime": "2026-12-08T23:00:00Z"
+        },
+        {
+            "temperatureC": 19.2,
+            "humidityPct": 89,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.6,
+            "weatherCode": 2,
+            "validTime": "2026-12-09T00:00:00Z"
+        },
+        {
+            "temperatureC": 22.8,
+            "humidityPct": 71,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-09T01:00:00Z"
+        },
+        {
+            "temperatureC": 25.9,
+            "humidityPct": 56,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T02:00:00Z"
+        },
+        {
+            "temperatureC": 27.7,
+            "humidityPct": 48,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T03:00:00Z"
+        },
+        {
+            "temperatureC": 28.8,
+            "humidityPct": 45,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 11,
+            "windSpeedKmh": 5.1,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T04:00:00Z"
+        },
+        {
+            "temperatureC": 29.3,
+            "humidityPct": 44,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 26,
+            "windSpeedKmh": 5.9,
+            "weatherCode": 2,
+            "validTime": "2026-12-09T05:00:00Z"
+        },
+        {
+            "temperatureC": 29.4,
+            "humidityPct": 45,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 42,
+            "windSpeedKmh": 7.2,
+            "weatherCode": 2,
+            "validTime": "2026-12-09T06:00:00Z"
+        },
+        {
+            "temperatureC": 27.9,
+            "humidityPct": 51,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 60,
+            "windSpeedKmh": 8.4,
+            "weatherCode": 3,
+            "validTime": "2026-12-09T07:00:00Z"
+        },
+        {
+            "temperatureC": 26.3,
+            "humidityPct": 61,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 77,
+            "windSpeedKmh": 7.5,
+            "weatherCode": 3,
+            "validTime": "2026-12-09T08:00:00Z"
+        },
+        {
+            "temperatureC": 23.9,
+            "humidityPct": 82,
+            "precipitationMm": 0.4,
+            "rainProbabilityPct": 87,
+            "windSpeedKmh": 6.5,
+            "weatherCode": 51,
+            "validTime": "2026-12-09T09:00:00Z"
+        },
+        {
+            "temperatureC": 21.3,
+            "humidityPct": 95,
+            "precipitationMm": 1.1,
+            "rainProbabilityPct": 84,
+            "windSpeedKmh": 5.2,
+            "weatherCode": 55,
+            "validTime": "2026-12-09T10:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 98,
+            "precipitationMm": 1.9,
+            "rainProbabilityPct": 72,
+            "windSpeedKmh": 2.9,
+            "weatherCode": 80,
+            "validTime": "2026-12-09T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.3,
+            "humidityPct": 98,
+            "precipitationMm": 0.9,
+            "rainProbabilityPct": 58,
+            "windSpeedKmh": 3.1,
+            "weatherCode": 53,
+            "validTime": "2026-12-09T12:00:00Z"
+        },
+        {
+            "temperatureC": 19.2,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 40,
+            "windSpeedKmh": 3.7,
+            "weatherCode": 3,
+            "validTime": "2026-12-09T13:00:00Z"
+        },
+        {
+            "temperatureC": 19.1,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 18,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T14:00:00Z"
+        },
+        {
+            "temperatureC": 18.9,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 2,
+            "validTime": "2026-12-09T15:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 3,
+            "validTime": "2026-12-09T16:00:00Z"
+        },
+        {
+            "temperatureC": 18.4,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 2,
+            "validTime": "2026-12-09T17:00:00Z"
+        },
+        {
+            "temperatureC": 17.9,
+            "humidityPct": 98,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 1,
+            "validTime": "2026-12-09T18:00:00Z"
+        },
+        {
+            "temperatureC": 17.4,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T19:00:00Z"
+        },
+        {
+            "temperatureC": 17.0,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T20:00:00Z"
+        },
+        {
+            "temperatureC": 16.6,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T21:00:00Z"
+        },
+        {
+            "temperatureC": 16.3,
+            "humidityPct": 96,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T22:00:00Z"
+        },
+        {
+            "temperatureC": 15.9,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-09T23:00:00Z"
+        },
+        {
+            "temperatureC": 17.5,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T00:00:00Z"
+        },
+        {
+            "temperatureC": 20.8,
+            "humidityPct": 80,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T01:00:00Z"
+        },
+        {
+            "temperatureC": 24.9,
+            "humidityPct": 57,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T02:00:00Z"
+        },
+        {
+            "temperatureC": 26.9,
+            "humidityPct": 50,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T03:00:00Z"
+        },
+        {
+            "temperatureC": 28.1,
+            "humidityPct": 48,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 5.8,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T04:00:00Z"
+        },
+        {
+            "temperatureC": 28.7,
+            "humidityPct": 46,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 6.8,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T05:00:00Z"
+        },
+        {
+            "temperatureC": 29.0,
+            "humidityPct": 44,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 6,
+            "windSpeedKmh": 7.8,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T06:00:00Z"
+        },
+        {
+            "temperatureC": 28.7,
+            "humidityPct": 44,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 13,
+            "windSpeedKmh": 9.2,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T07:00:00Z"
+        },
+        {
+            "temperatureC": 27.9,
+            "humidityPct": 46,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 21,
+            "windSpeedKmh": 8.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T08:00:00Z"
+        },
+        {
+            "temperatureC": 26.6,
+            "humidityPct": 55,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 26,
+            "windSpeedKmh": 6.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T09:00:00Z"
+        },
+        {
+            "temperatureC": 22.8,
+            "humidityPct": 75,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 25,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T10:00:00Z"
+        },
+        {
+            "temperatureC": 20.3,
+            "humidityPct": 86,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 20,
+            "windSpeedKmh": 4.2,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 91,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 16,
+            "windSpeedKmh": 3.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T12:00:00Z"
+        },
+        {
+            "temperatureC": 19.2,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 13,
+            "windSpeedKmh": 3.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T13:00:00Z"
+        },
+        {
+            "temperatureC": 19.0,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 9,
+            "windSpeedKmh": 4.8,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T14:00:00Z"
+        },
+        {
+            "temperatureC": 18.6,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 6,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T15:00:00Z"
+        },
+        {
+            "temperatureC": 18.3,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T16:00:00Z"
+        },
+        {
+            "temperatureC": 18.1,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 1,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T17:00:00Z"
+        },
+        {
+            "temperatureC": 17.9,
+            "humidityPct": 91,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T18:00:00Z"
+        },
+        {
+            "temperatureC": 17.8,
+            "humidityPct": 90,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T19:00:00Z"
+        },
+        {
+            "temperatureC": 17.7,
+            "humidityPct": 88,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T20:00:00Z"
+        },
+        {
+            "temperatureC": 17.6,
+            "humidityPct": 87,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T21:00:00Z"
+        },
+        {
+            "temperatureC": 17.6,
+            "humidityPct": 86,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T22:00:00Z"
+        },
+        {
+            "temperatureC": 17.5,
+            "humidityPct": 86,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-10T23:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 79,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 3.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T00:00:00Z"
+        },
+        {
+            "temperatureC": 21.9,
+            "humidityPct": 69,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.2,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T01:00:00Z"
+        },
+        {
+            "temperatureC": 24.8,
+            "humidityPct": 57,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T02:00:00Z"
+        },
+        {
+            "temperatureC": 27.1,
+            "humidityPct": 48,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T03:00:00Z"
+        },
+        {
+            "temperatureC": 28.3,
+            "humidityPct": 44,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 4,
+            "windSpeedKmh": 6.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T04:00:00Z"
+        },
+        {
+            "temperatureC": 28.9,
+            "humidityPct": 42,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 10,
+            "windSpeedKmh": 7.3,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T05:00:00Z"
+        },
+        {
+            "temperatureC": 29.0,
+            "humidityPct": 43,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 19,
+            "windSpeedKmh": 7.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T06:00:00Z"
+        },
+        {
+            "temperatureC": 28.4,
+            "humidityPct": 47,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 35,
+            "windSpeedKmh": 7.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-11T07:00:00Z"
+        },
+        {
+            "temperatureC": 27.3,
+            "humidityPct": 53,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 53,
+            "windSpeedKmh": 6.4,
+            "weatherCode": 2,
+            "validTime": "2026-12-11T08:00:00Z"
+        },
+        {
+            "temperatureC": 25.8,
+            "humidityPct": 61,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 65,
+            "windSpeedKmh": 5.4,
+            "weatherCode": 2,
+            "validTime": "2026-12-11T09:00:00Z"
+        },
+        {
+            "temperatureC": 23.8,
+            "humidityPct": 71,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 66,
+            "windSpeedKmh": 4.1,
+            "weatherCode": 51,
+            "validTime": "2026-12-11T10:00:00Z"
+        },
+        {
+            "temperatureC": 21.4,
+            "humidityPct": 83,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 61,
+            "windSpeedKmh": 2.6,
+            "weatherCode": 51,
+            "validTime": "2026-12-11T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.6,
+            "humidityPct": 92,
+            "precipitationMm": 0.1,
+            "rainProbabilityPct": 52,
+            "windSpeedKmh": 2.2,
+            "weatherCode": 51,
+            "validTime": "2026-12-11T12:00:00Z"
+        },
+        {
+            "temperatureC": 18.9,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 36,
+            "windSpeedKmh": 3.0,
+            "weatherCode": 1,
+            "validTime": "2026-12-11T13:00:00Z"
+        },
+        {
+            "temperatureC": 18.8,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 15,
+            "windSpeedKmh": 4.2,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T14:00:00Z"
+        },
+        {
+            "temperatureC": 18.7,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T15:00:00Z"
+        },
+        {
+            "temperatureC": 18.4,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T16:00:00Z"
+        },
+        {
+            "temperatureC": 18.1,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T17:00:00Z"
+        },
+        {
+            "temperatureC": 17.9,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.4,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T18:00:00Z"
+        },
+        {
+            "temperatureC": 17.7,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T19:00:00Z"
+        },
+        {
+            "temperatureC": 17.4,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.3,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T20:00:00Z"
+        },
+        {
+            "temperatureC": 17.5,
+            "humidityPct": 91,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.5,
+            "weatherCode": 0,
+            "validTime": "2026-12-11T21:00:00Z"
+        },
+        {
+            "temperatureC": 17.7,
+            "humidityPct": 90,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-11T22:00:00Z"
+        },
+        {
+            "temperatureC": 18.3,
+            "humidityPct": 88,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 2,
+            "validTime": "2026-12-11T23:00:00Z"
+        },
+        {
+            "temperatureC": 19.3,
+            "humidityPct": 84,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T00:00:00Z"
+        },
+        {
+            "temperatureC": 21.4,
+            "humidityPct": 75,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.6,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T01:00:00Z"
+        },
+        {
+            "temperatureC": 24.0,
+            "humidityPct": 64,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 7.2,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T02:00:00Z"
+        },
+        {
+            "temperatureC": 26.1,
+            "humidityPct": 55,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 3,
+            "windSpeedKmh": 8.6,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T03:00:00Z"
+        },
+        {
+            "temperatureC": 27.4,
+            "humidityPct": 50,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 10,
+            "windSpeedKmh": 9.3,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T04:00:00Z"
+        },
+        {
+            "temperatureC": 28.3,
+            "humidityPct": 47,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 19,
+            "windSpeedKmh": 10.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T05:00:00Z"
+        },
+        {
+            "temperatureC": 28.6,
+            "humidityPct": 47,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 29,
+            "windSpeedKmh": 10.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T06:00:00Z"
+        },
+        {
+            "temperatureC": 28.3,
+            "humidityPct": 49,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 42,
+            "windSpeedKmh": 8.6,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T07:00:00Z"
+        },
+        {
+            "temperatureC": 27.4,
+            "humidityPct": 54,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 55,
+            "windSpeedKmh": 6.8,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T08:00:00Z"
+        },
+        {
+            "temperatureC": 26.0,
+            "humidityPct": 61,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 61,
+            "windSpeedKmh": 5.1,
+            "weatherCode": 3,
+            "validTime": "2026-12-12T09:00:00Z"
+        },
+        {
+            "temperatureC": 23.8,
+            "humidityPct": 72,
+            "precipitationMm": 0.2,
+            "rainProbabilityPct": 55,
+            "windSpeedKmh": 4.5,
+            "weatherCode": 51,
+            "validTime": "2026-12-12T10:00:00Z"
+        },
+        {
+            "temperatureC": 21.1,
+            "humidityPct": 85,
+            "precipitationMm": 0.2,
+            "rainProbabilityPct": 42,
+            "windSpeedKmh": 4.1,
+            "weatherCode": 51,
+            "validTime": "2026-12-12T11:00:00Z"
+        },
+        {
+            "temperatureC": 19.1,
+            "humidityPct": 94,
+            "precipitationMm": 0.2,
+            "rainProbabilityPct": 29,
+            "windSpeedKmh": 4.2,
+            "weatherCode": 51,
+            "validTime": "2026-12-12T12:00:00Z"
+        },
+        {
+            "temperatureC": 18.4,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 18,
+            "windSpeedKmh": 4.2,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T13:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 97,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 7,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T14:00:00Z"
+        },
+        {
+            "temperatureC": 18.5,
+            "humidityPct": 96,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T15:00:00Z"
+        },
+        {
+            "temperatureC": 18.2,
+            "humidityPct": 95,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.7,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T16:00:00Z"
+        },
+        {
+            "temperatureC": 18.0,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T17:00:00Z"
+        },
+        {
+            "temperatureC": 17.7,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 2,
+            "validTime": "2026-12-12T18:00:00Z"
+        },
+        {
+            "temperatureC": 17.5,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.2,
+            "weatherCode": 1,
+            "validTime": "2026-12-12T19:00:00Z"
+        },
+        {
+            "temperatureC": 17.3,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 5.0,
+            "weatherCode": 1,
+            "validTime": "2026-12-12T20:00:00Z"
+        },
+        {
+            "temperatureC": 17.3,
+            "humidityPct": 94,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.9,
+            "weatherCode": 0,
+            "validTime": "2026-12-12T21:00:00Z"
+        },
+        {
+            "temperatureC": 17.6,
+            "humidityPct": 93,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.6,
+            "weatherCode": 0,
+            "validTime": "2026-12-12T22:00:00Z"
+        },
+        {
+            "temperatureC": 18.1,
+            "humidityPct": 92,
+            "precipitationMm": 0.0,
+            "rainProbabilityPct": 0,
+            "windSpeedKmh": 4.3,
+            "weatherCode": 0,
+            "validTime": "2026-12-12T23:00:00Z"
+        }
+    ],
+    "daily": [
+        {
+            "precipitationMm": 5.2,
+            "et0Mm": 2.79,
+            "temperatureMaxC": 28.3,
+            "temperatureMinC": 18.4,
+            "date": "2026-12-06"
+        },
+        {
+            "precipitationMm": 11.9,
+            "et0Mm": 3.55,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 18.4,
+            "date": "2026-12-07"
+        },
+        {
+            "precipitationMm": 0.6,
+            "et0Mm": 3.77,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 17.2,
+            "date": "2026-12-08"
+        },
+        {
+            "precipitationMm": 4.3,
+            "et0Mm": 3.86,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 15.9,
+            "date": "2026-12-09"
+        },
+        {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.33,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 17.4,
+            "date": "2026-12-10"
+        },
+        {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.13,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 17.4,
+            "date": "2026-12-11"
+        },
+        {
+            "precipitationMm": 0.6,
+            "et0Mm": 4.17,
+            "temperatureMaxC": 28.6,
+            "temperatureMinC": 17.3,
+            "date": "2026-12-12"
+        }
+    ]
+}

@@ -1,0 +1,1802 @@
+[
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "24919bdd686fc5613e096f8d550dca769fe019a6918c7770a211f62fee1bcf72",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 4.57,
+            "temperatureMaxC": 31.4,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f26f23bfbf22c3cefd3cadf10b757adbcc15e7ed7a5f61c0f549d6cc0bd8e764",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 4.85,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 22.6
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "bdbb24ee3c7f03bea682ede07fd9a3cc0a2d1aae6f3f7951c83273b302508416",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 2.5,
+            "et0Mm": 3.81,
+            "temperatureMaxC": 29.6,
+            "temperatureMinC": 22.8
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "2caa6b4ec45ec0a3a6485028921e80f37cd0d078b11da38868c4ee9e932f6970",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 7.4,
+            "et0Mm": 3.41,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a977f22a25be9ec70b16d437a32b822172ded47fb115de622104f0c78afd0440",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.2,
+            "et0Mm": 4.29,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "542149d61ea78cad0859ff88e62ad3f626b1b73f6f2e353f18b555fd8b231742",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.9,
+            "et0Mm": 3.76,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c462abc9a8da27ad22428f9aa9d8afd89c31c2c1f710ce750670aff9548ec262",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 13.3,
+            "et0Mm": 2.6,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "72cec6b6d24ce71032a6e9693dc90893d63456c81129b0718c5df6b0fb215df5",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 11.8,
+            "et0Mm": 3.15,
+            "temperatureMaxC": 28.9,
+            "temperatureMinC": 21.3
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "73f64aef5ac4267f0eb8fe77cd7062cd905215a82cd4b2f52878c2a0a3b7e2dc",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 11.6,
+            "et0Mm": 3.79,
+            "temperatureMaxC": 30.1,
+            "temperatureMinC": 22.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "fd8c8bbeb96124f28713f75fc2b6a9caf6e0831a56750ada65403d776460141f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.7,
+            "et0Mm": 3.16,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 22.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "6308cc7155121beb92db620b90109b468ee41e056cb7f9c932d22ec13331389f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.4,
+            "et0Mm": 3.66,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 22.3
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d2cf063c0fa61fccd8bc0cb12f4880dd5426565c58929e50992f400829f92eda",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.8,
+            "et0Mm": 3.29,
+            "temperatureMaxC": 28.9,
+            "temperatureMinC": 22.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1cde0244d3fce375d864d8f395d93fc4006bea6c7db0343536eabdc9d653b9d5",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 5.7,
+            "et0Mm": 2.84,
+            "temperatureMaxC": 28.0,
+            "temperatureMinC": 22.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a927e8f987f296e82885f52ac0ad43b30ee9d09f72d541a03ed0e6457c9f2021",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 7.3,
+            "et0Mm": 3.21,
+            "temperatureMaxC": 28.3,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "bbff7d39e25ac7621328f5d49ea0bb678577dca87f8628d3b8e6cb443afad8c1",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.5,
+            "et0Mm": 3.17,
+            "temperatureMaxC": 28.0,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9d5682eae2bd25dd82faac10913dbdf297e5f3041e7b756a30fed87fd6ffa3d9",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.7,
+            "et0Mm": 4.03,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 21.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "6cb7454f6cd8cd79342a4a3736176b72404a745bd58c44a74e1b65af87c4cc72",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 5.6,
+            "et0Mm": 3.51,
+            "temperatureMaxC": 28.4,
+            "temperatureMinC": 22.3
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c06b4c7daed9c569bb57efe7509f5c3e0a6f80b5f6c06479d566c06471f02e4f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 3.2,
+            "et0Mm": 3.29,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7406959efc8136cd7395181799bd544025d28a8b947382bac286c0f5831f68c7",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 6.2,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "2da0d66fc9b1f221f32c23e6eee9e72589df16636fd3d92c30c08eac1cd4fe7e",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 2.9,
+            "et0Mm": 3.06,
+            "temperatureMaxC": 27.8,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f56872ae0902b7f83263eb0674e66ff477105796e1b3f1f6940d8f836720507f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 6.8,
+            "et0Mm": 3.21,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f463e371131aee3c813a7aded2a63afdf3a418e72582d124da69e626fcf906c7",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.5,
+            "et0Mm": 3.51,
+            "temperatureMaxC": 29.4,
+            "temperatureMinC": 19.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "8ffec6a4dc59e645342ee9f3795a2e5071f62154a29cf7ef8b484fbd7c0faa4b",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.87,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f4000c68bb32e23c1accb16dafed1c4f777ca753958cb4e9a91be49075c1f960",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.56,
+            "temperatureMaxC": 30.5,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "727ea9b8ad2a9f51b338b8d319a3dba7a2781a04472d1747be11e71f60505c39",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.82,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "0995898c892a6336d558624264a9fefb61954f227e739e42f2e08a134cb6532b",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.93,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c069b4175191449e073dc36b6bf8f78dae78b52d4000a6175f065adcc25c6d34",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.6,
+            "et0Mm": 3.48,
+            "temperatureMaxC": 27.2,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "642a2124ce7833b25c159a2c2f77a83c2ffa5aee79ada44022f12b67f0ee0283",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.5,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 28.6,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9959a2e882eb55eda82eee6c0a3e804c5539659f0361a304e536a0c200f40626",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.7,
+            "et0Mm": 3.48,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 22.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-30",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7950864c85f7667b36b02412f0a0c5ce7cca6a4c5bc8d7a14c2a6bef435ed27a",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-30",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 3.4,
+            "et0Mm": 3.37,
+            "temperatureMaxC": 28.0,
+            "temperatureMinC": 22.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-10-31",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5579491fc840bb96512cd459497d373abbebb2e333a8dff8c1bba443171458b7",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-10-31",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 3.88,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 19.8
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c7e9636307e50900c0133da31cb9208060aab11a23d70ae2ceb20eff38eff5b0",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.71,
+            "temperatureMaxC": 30.3,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "70c72f17b4c7a050f85a13c2dbfedad15e40d7cd1e249d18160ab99e74bc0385",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 5.3,
+            "et0Mm": 3.33,
+            "temperatureMaxC": 28.5,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "332efbc8f6675087270c798f3178be0a4887cd9713344d9c658124e80ec4b6dc",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.2,
+            "et0Mm": 3.25,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 21.8
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "56e0f7bec3567cdc6e0c165517c4eec0d64db700bd7dc0da01f6ba9c256b64a2",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 6.7,
+            "et0Mm": 3.48,
+            "temperatureMaxC": 28.6,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ce55d650fc4614fe3cd549028bad396ad86d1db60f83a7fec5e6c5f1505a8eec",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.42,
+            "temperatureMaxC": 29.8,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "56e5db0548853c29a7948eb941dd9a2ba2d51c381c07601059c92df0784b4e9d",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.19,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a461981077c6dd7a7d3f9ecbfd4c405d325b78ec89c06a986563648a3f1070e8",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 3.7,
+            "temperatureMaxC": 28.5,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a17acce1d9c8ec0c03e753a3c45603574eb6ef8ceae063918fd8335d4c36dd59",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 4.41,
+            "temperatureMaxC": 28.9,
+            "temperatureMinC": 21.7
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4c6990f66fca774cf79e32c8ad78741ceae940ed4826eef8f8edcaa3bf24f918",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.0,
+            "et0Mm": 3.36,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c6eb9a8415254b9fd7fc0e73e16a1c219264ee01d575e7c147a94e910d881881",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.6,
+            "et0Mm": 2.45,
+            "temperatureMaxC": 24.4,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "6319a868f4a94a1c4cfc2029b92398875f1bcfb28764cd4ddb2730568d869cf1",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 3.6,
+            "et0Mm": 2.21,
+            "temperatureMaxC": 24.8,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7d77cc3bd1f5704b4bf224bac488fc9615469e6f9337f4e5ec493cb223d7a77b",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 7.7,
+            "et0Mm": 1.45,
+            "temperatureMaxC": 24.3,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b1767e558c42dd5261a8379f49b1273096346af24fbf609ebfe5033462dc48a1",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 4.3,
+            "et0Mm": 2.07,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7f69d264953af98b6ab5c83f5f9869af5c39d744d7541257401542fe8ac70924",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 4.06,
+            "temperatureMaxC": 29.9,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "20131533edf0259585249ebeecf586131bd8e878812f4eedbb2bbc0530e30deb",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.68,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5ef4f69ca6bbd4d391a333844ec3654bfe28159d393209f74d87b29bf26be29b",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.43,
+            "temperatureMaxC": 29.7,
+            "temperatureMinC": 21.8
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1b7b0274c4b003151e7e238e600db1efe142a87d16980b5a0e2edaeca19eb210",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.1,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "47131d209d1ea91b20587b36b409da70e7ee98d3cea7cb03bf576f061b42c84f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.19,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4574d822d098c7d32d68560fc7bbaa292acf2d5269cb413d42078b8bd67ed74c",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 3.53,
+            "temperatureMaxC": 27.9,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "6c9c87555f01043217afbd1d9007ed2d32e883ffd3673e24f92772c178b4f799",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 3.46,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3888c844fbc928282d9f16459da1100a673a2545cfdf73169e7bf131db1a864a",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.4,
+            "et0Mm": 2.81,
+            "temperatureMaxC": 26.1,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "125bf6c892c0daa494b792c02f10e383b1b2dffb5ad78c83644eb3f5a72be583",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.3,
+            "et0Mm": 3.12,
+            "temperatureMaxC": 26.6,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "dfe0187506a4050470c8fc42487b538a66faf4d9508182ebede4840c40594079",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.81,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7c6fca26afb26d1b3f69e1cabf8a14c6361ea85ef8db04831b47831df3715c6a",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 3.2,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "34ead7f9731e6045d02770dc9d8778e540a3cffbf0d54f857b05b985714db5a2",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.3,
+            "et0Mm": 3.08,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1f8f00fc7f2b45f4d757212b86e16fee56d72d7dbff28d86074afa9192824943",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 1.8,
+            "et0Mm": 2.35,
+            "temperatureMaxC": 26.3,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "148a0c4e710f812fd27b4e4ab0383d314f856a923ffaf4c2ad65ce60f602ef4f",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 8.4,
+            "et0Mm": 1.19,
+            "temperatureMaxC": 24.7,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "99b2eedd359ec0e8c6cd44161bf799acc48208119cfdab9e67a280f920294720",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 56.7,
+            "et0Mm": 0.75,
+            "temperatureMaxC": 24.1,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dl-bh#REANALYSIS",
+        "SK": "DATE#2026-11-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dl-bh",
+        "marketRegionId": "dak-lak",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "df2c34c4936509b7c15a5239e878204775f1d098569bf98b98baa8cebfef2dbb",
+        "fetchedAt": "2026-12-06T09:22:34.295754Z",
+        "validDate": "2026-11-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.92,
+            "longitude": 108.27
+        },
+        "returnedLocation": {
+            "latitude": 13.0,
+            "longitude": 108.25
+        },
+        "weather": {
+            "precipitationMm": 14.6,
+            "et0Mm": 1.06,
+            "temperatureMaxC": 24.7,
+            "temperatureMinC": 21.3
+        }
+    }
+]

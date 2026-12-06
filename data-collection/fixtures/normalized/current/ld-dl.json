@@ -1,0 +1,30 @@
+{
+    "PK": "WEATHER#ld-dl#CURRENT",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "weatherRegionId": "ld-dl",
+    "marketRegionId": "lam-dong",
+    "dataType": "CURRENT",
+    "source": "open-meteo",
+    "snapshotId": "bc52ca2bb5b457d5521174502d21b06db22ab5d3409b8374278e638ad57b146b",
+    "fetchedAt": "2026-12-06T09:16:03.430208Z",
+    "validTime": "2026-12-06T09:15:00Z",
+    "modelRunAt": null,
+    "intervalSeconds": 900,
+    "requestedLocation": {
+        "latitude": 11.58,
+        "longitude": 108.08
+    },
+    "returnedLocation": {
+        "latitude": 11.564148,
+        "longitude": 108.08035
+    },
+    "weather": {
+        "temperatureC": 24.9,
+        "humidityPct": 70,
+        "precipitationMm": 0.05,
+        "windSpeedKmh": 5.4,
+        "weatherCode": 51
+    }
+}

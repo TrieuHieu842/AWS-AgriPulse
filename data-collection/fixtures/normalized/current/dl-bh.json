@@ -1,0 +1,30 @@
+{
+    "PK": "WEATHER#dl-bh#CURRENT",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "weatherRegionId": "dl-bh",
+    "marketRegionId": "dak-lak",
+    "dataType": "CURRENT",
+    "source": "open-meteo",
+    "snapshotId": "40fa179cdbd4fc303b5d4b96db5140f4b70f00fe338ef14de0fa05ae22fcfdce",
+    "fetchedAt": "2026-12-06T09:16:01.926148Z",
+    "validTime": "2026-12-06T09:15:00Z",
+    "modelRunAt": null,
+    "intervalSeconds": 900,
+    "requestedLocation": {
+        "latitude": 12.92,
+        "longitude": 108.27
+    },
+    "returnedLocation": {
+        "latitude": 12.899824,
+        "longitude": 108.31062
+    },
+    "weather": {
+        "temperatureC": 27.5,
+        "humidityPct": 65,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 1.5,
+        "weatherCode": 2
+    }
+}

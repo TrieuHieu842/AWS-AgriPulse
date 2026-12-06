@@ -1,0 +1,30 @@
+{
+    "PK": "WEATHER#gl-pl#CURRENT",
+    "SK": "LATEST",
+    "schemaVersion": 1,
+    "isFixture": true,
+    "weatherRegionId": "gl-pl",
+    "marketRegionId": "gia-lai",
+    "dataType": "CURRENT",
+    "source": "open-meteo",
+    "snapshotId": "67512aa3b2ce5ec08d8b3c4ae7394d85b282668d168baaa2184b85f7b9c7c0c5",
+    "fetchedAt": "2026-12-06T09:16:04.194106Z",
+    "validTime": "2026-12-06T09:15:00Z",
+    "modelRunAt": null,
+    "intervalSeconds": 900,
+    "requestedLocation": {
+        "latitude": 13.98,
+        "longitude": 108.0
+    },
+    "returnedLocation": {
+        "latitude": 13.954306,
+        "longitude": 107.98342
+    },
+    "weather": {
+        "temperatureC": 25.1,
+        "humidityPct": 82,
+        "precipitationMm": 0.0,
+        "windSpeedKmh": 7.5,
+        "weatherCode": 2
+    }
+}

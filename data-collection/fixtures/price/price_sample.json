@@ -1,0 +1,58 @@
+[
+    {
+        "PK": "PRICE#dak-lak#robusta-domestic",
+        "SK": "DATE#2026-12-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "marketRegionId": "dak-lak",
+        "seriesId": "robusta-domestic",
+        "marketDate": "2026-12-05",
+        "priceVndPerKg": 72800,
+        "currency": "VND",
+        "unit": "kg",
+        "source": "giacaphe-manual-test",
+        "fetchedAt": "2026-12-06T08:50:54.470814+00:00"
+    },
+    {
+        "PK": "PRICE#lam-dong#robusta-domestic",
+        "SK": "DATE#2026-12-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "marketRegionId": "lam-dong",
+        "seriesId": "robusta-domestic",
+        "marketDate": "2026-12-05",
+        "priceVndPerKg": 71700,
+        "currency": "VND",
+        "unit": "kg",
+        "source": "giacaphe-manual-test",
+        "fetchedAt": "2026-12-06T08:50:54.470912+00:00"
+    },
+    {
+        "PK": "PRICE#gia-lai#robusta-domestic",
+        "SK": "DATE#2026-12-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "marketRegionId": "gia-lai",
+        "seriesId": "robusta-domestic",
+        "marketDate": "2026-12-05",
+        "priceVndPerKg": 72800,
+        "currency": "VND",
+        "unit": "kg",
+        "source": "giacaphe-manual-test",
+        "fetchedAt": "2026-12-06T08:50:54.470997+00:00"
+    },
+    {
+        "PK": "PRICE#dak-nong#robusta-domestic",
+        "SK": "DATE#2026-12-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "marketRegionId": "dak-nong",
+        "seriesId": "robusta-domestic",
+        "marketDate": "2026-12-05",
+        "priceVndPerKg": 73000,
+        "currency": "VND",
+        "unit": "kg",
+        "source": "giacaphe-manual-test",
+        "fetchedAt": "2026-12-06T08:50:54.471122+00:00"
+    }
+]

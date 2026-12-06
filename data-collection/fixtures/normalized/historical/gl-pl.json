@@ -1,0 +1,1802 @@
+[
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ade1ab24a966b4f084ab6063b1de02b7af14b8511b7cb67a4275e2bc917778e7",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 4.6,
+            "et0Mm": 4.37,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c10a410c4f19b51bed6280cabb9769428f88fc7dbd62d216958b8933e3cd0027",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.74,
+            "temperatureMaxC": 30.0,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "59aba46be43d89ddbd2f5f8bf88c313d34d8ee78c8f05d5ba4aace962257c013",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.3,
+            "et0Mm": 4.26,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 21.8
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4cd07486afc395077f0eaf6c01b85770b06175826dec1cf807d389a8672bf066",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.4,
+            "et0Mm": 3.66,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "38bb1ca5b8ca2dfc0d1e8aa748ee77539368c4ce02e546f0bc65a1763796d2c9",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.5,
+            "et0Mm": 4.61,
+            "temperatureMaxC": 30.8,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d83cab6b23723040533ad31b9b5c677b7366e7906d738dac7980c1a05159030f",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 27.6,
+            "et0Mm": 3.79,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 19.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "06b7e3ce759aa10cdb6e74fa2de8b92be29dbe1505806cb01032790c66d3f6ae",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 9.5,
+            "et0Mm": 1.69,
+            "temperatureMaxC": 26.5,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "abf29446099809d5d9519a0940521dac4964fd40abd13a0922ff392695c21cc9",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 17.5,
+            "et0Mm": 2.74,
+            "temperatureMaxC": 27.1,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "cd80e6cdbd32bb2068ea6d54d3921dce10a1bbacfc5640ec9897930e1647b08a",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.6,
+            "et0Mm": 3.95,
+            "temperatureMaxC": 29.8,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1765c5e5fd2569d8fb0cdde93c93429af9c3017aa0796d1b18c98e1b6cff5333",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.2,
+            "et0Mm": 3.46,
+            "temperatureMaxC": 27.2,
+            "temperatureMinC": 22.7
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ac42929e97451ab23fb50ea8b39438a08b8275196510d633155274ea43c2a774",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.7,
+            "et0Mm": 3.73,
+            "temperatureMaxC": 28.0,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "49b99986ba11430d60c4baed6370925ca70fea4d35990dfa565bb41c1d2f1f66",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.7,
+            "et0Mm": 3.56,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 22.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3b014ffd95b8bccb635ffdd7a2405fe5efce2b283c363b164ff8e7908d95bcb5",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 8.1,
+            "et0Mm": 3.33,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 22.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "049f16d3a374fb3251329ea9268ec8f3b4cb8b3b072660e4915e1b99a2299f54",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.9,
+            "et0Mm": 4.13,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f0717fb1d008781419b32cb779113ffc375d001c467633c33d35b3c86ee6e236",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.89,
+            "temperatureMaxC": 29.6,
+            "temperatureMinC": 19.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4b706a716ca6a0e322a35386e926c2ef9aab07b1d749d0decae45fe615c38e56",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.6,
+            "et0Mm": 4.81,
+            "temperatureMaxC": 29.7,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c9916d29506d0abb7831788432ba77798d99d84453c0629d6147f2f24b4c1783",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 3.95,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "58f9885d597b006504bbdbbf0abf95691e47c024cd58d044963322da03e82b03",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.5,
+            "et0Mm": 3.59,
+            "temperatureMaxC": 28.3,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d147189eb72d36a65b9fe28b3b15b054a2d4949b04021d17471f6a35e109c2ab",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 3.94,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a5d96cbaf0e82477d793c96743afe2a5d5c7f9ec1ff47f2f258103bb27d305b4",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 6.8,
+            "et0Mm": 3.42,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1dcb8726a2046d673171a15b1ba55012dc0eff4fc0fe5fd14ea9b3a8accd48c4",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.9,
+            "et0Mm": 4.29,
+            "temperatureMaxC": 30.3,
+            "temperatureMinC": 19.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f523013903e3c8853a1a827196d713854bbc5789a3d07392bfd5912b294e9de5",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.9,
+            "et0Mm": 3.78,
+            "temperatureMaxC": 29.7,
+            "temperatureMinC": 19.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "2dc0cf0d399fc64f0f840f09b648d2af535ca14a920676564e5741864f25327f",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.71,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "172262b98fade1d1f280559031419f184e1eee6348d83fe6fac62ee3fa9a758c",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.37,
+            "temperatureMaxC": 30.5,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "77694715a39b599d49e60dafa19d6fd35156fa35e201d9a6b0504fcf1dfa5251",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.02,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 19.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3708be9eacb8f35b02ba9b2bed0d998c2197ce3494da21ecd7b438ce4cfdc08c",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.7,
+            "temperatureMaxC": 30.0,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ca5cb44b3086c6b60109cc6abe8d949f3407b64edf6c1f47481c336a06c08c85",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.36,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5f3dcd1a1a04f10d69b60384227a0b34e09c1f5944a7bfcb8d1d41e46b21d30f",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.3,
+            "et0Mm": 3.27,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7c3e8cdec48817c3df561ec1576330d277273353eb67cce6e4f1e097dfedea73",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 3.8,
+            "temperatureMaxC": 29.6,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-30",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "8d9a0373c58abdb4fb72fe494fb685dc2960bf48856e2c7b8d3bb49ff62b68c9",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-30",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.4,
+            "et0Mm": 3.54,
+            "temperatureMaxC": 29.6,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-10-31",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "035bc3197c81b08b5c87451a93786f3f5eecfb42c434f3b379b6181a29ea4fca",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-10-31",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.78,
+            "temperatureMaxC": 31.0,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b526d605fd31532c197368779114646d4f423fe434d861af1fe9d1e0b9afc3c6",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.6,
+            "temperatureMaxC": 30.9,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "fe62fc843b97f07e8d3d8da4a6544785b71e60bc73084dd12a5388019c760523",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 4.5,
+            "et0Mm": 4.37,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1f0a0d9c2e8117a10bb3f6f94af5a0a245351e1c894a7b04471d11594106f2c0",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 8.4,
+            "et0Mm": 3.23,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f4af45393ab04cb8f61805fb87b644fcc9308ecd90f21f405d8a3d16d5314a9b",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 6.5,
+            "et0Mm": 3.63,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ad48caec25903bebc53b525350553a4405f285aac838cd444a3d460e3e4cba15",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.07,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "e06f03be6e46f016bf4bcb0a0edd91ab00ba6c98d447e7adaca1399a79a49874",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.67,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3bb20d7bae8a3d3fc65c102c0722b0d25f09849ce83d54b77b709eaeb7083e16",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 4.07,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "67e373e86e3a610631e7a1d50fbd867417408d371af5db990fd026f389e229f8",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 5.08,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 21.5
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "11cf985a4757cc43d3dd08dc54be208d77db580edf48f975f2ae28b1ee199746",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.8,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "64ed72d7d7be864d5cc98c4cca0cc98b8e6841303e05b180a586248d84c12b97",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 3.76,
+            "temperatureMaxC": 26.1,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4239a9efe9618a33c6c22db4be9bc02ebf1525d8370b7cb20224f082d3b9f369",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.8,
+            "et0Mm": 3.3,
+            "temperatureMaxC": 26.1,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "0bf09ec5b95d70498ee4878d18ea2cc76cdec7c1bde5c7ac0773beed05235eea",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 8.3,
+            "et0Mm": 2.66,
+            "temperatureMaxC": 25.9,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b64bf65aab1ac004db1c642a46f6641e5e56ddd8d7ec7ab91b281bdb4615c54e",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 6.2,
+            "et0Mm": 2.55,
+            "temperatureMaxC": 28.1,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9d7a465ba04d023365f4cb085a9063a198d22d1f7f083c300dc0afb142e0e7f6",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 16.6,
+            "et0Mm": 2.68,
+            "temperatureMaxC": 28.5,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "84e5d716af14fd3390986928ac7ff08ea332131e955ea51c2f7e56dafccea2ca",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.5,
+            "et0Mm": 3.92,
+            "temperatureMaxC": 29.9,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b662d69e31e8a40129a41bdcf8760acf9bb3e29f32e92818dacd57b93f1676c8",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.01,
+            "temperatureMaxC": 29.4,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f081a4f486824e59429bce06b163e33608dc7fedabba6559f48f469a4bf94fd0",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.54,
+            "temperatureMaxC": 29.8,
+            "temperatureMinC": 19.7
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "373f6e09502a5a90839b78f8a08a93e666ed2ae2009111fb4e98bc33beb1356b",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.6,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "87fe669add0135db40c72dc3d249286f864670b7d28153bb294223cb50e11cad",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.54,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "51219b5f554faf5f64f0a470b2df58313186e04f9f2dd2400f5903e73611b2ca",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.13,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "18e1ab1fa9437ae9c8d42ceabd9bf338bc2573cdc25ebdcfdbf190a83badcd35",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 3.69,
+            "temperatureMaxC": 26.9,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4bd0f3d7fac56533b32ced9dd235a4ba8e67728a5400fca24844478b11664019",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.6,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 18.3
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "8e8b8103f5659c68c44c6e88bd248da2476e253150a0ce254c324855225d3a59",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.34,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 19.1
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5b0e4cc7783ef595ce2a9a41c33c6c577a022d8fcbb064f3423b1720ce4cb5ea",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.63,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 19.8
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3fa82cf6227d5ab5da0af49c6a515e2acbb7b4de58c3edeb930d1d0d6144096f",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 3.68,
+            "temperatureMaxC": 27.8,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "620fb2e741466f552f11cdc27178e4a6bca1a65af2023155188df25de0dcea03",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.1,
+            "et0Mm": 2.94,
+            "temperatureMaxC": 27.0,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ad11516d258957b85ff95cc9b92ed8ba533667d3046e4b72ed6028840c20563b",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 46.9,
+            "et0Mm": 2.56,
+            "temperatureMaxC": 27.1,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1201690deb0688fa999bb7e2190f388558dbc34b50a4e95a7affd0bdc4d8cf83",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 39.2,
+            "et0Mm": 1.19,
+            "temperatureMaxC": 23.5,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#gl-pl#REANALYSIS",
+        "SK": "DATE#2026-11-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "gl-pl",
+        "marketRegionId": "gia-lai",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1380be97688c1120c71f4c9d27d32dfbfc59b80ae6e3d346f9c4c31f56ce0c4f",
+        "fetchedAt": "2026-12-06T09:22:36.713985Z",
+        "validDate": "2026-11-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 13.98,
+            "longitude": 108.0
+        },
+        "returnedLocation": {
+            "latitude": 14.0,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.6,
+            "et0Mm": 2.37,
+            "temperatureMaxC": 25.5,
+            "temperatureMinC": 20.8
+        }
+    }
+]

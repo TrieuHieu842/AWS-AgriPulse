@@ -1,0 +1,1802 @@
+[
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ca33f9affb143be969f1c02772477598411e548d1c63d340791353cfb0459752",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.4,
+            "et0Mm": 4.28,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 18.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c937b38fd373ec31012e304085bb1c0ab66df607ad0500a19324869051d001ae",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 4.03,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d94b26221c0575dd2abad35d6bf9244626e379da99a230080576b41c0be9f709",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 9.2,
+            "et0Mm": 3.78,
+            "temperatureMaxC": 27.6,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "01a98a4745664fab2161c2cafed3b4bd02198be5ba76aee0408ef1064a66941d",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 16.1,
+            "et0Mm": 3.53,
+            "temperatureMaxC": 26.6,
+            "temperatureMinC": 19.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "dbdc48b108211b1187051da1f14801f67ce12b445197dd0923773addfd18508a",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 27.9,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 18.9
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "8155784b6a1cae423d9b52102d056202e7aef49d9346e64bf7704544c77efbb1",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 22.3,
+            "et0Mm": 3.28,
+            "temperatureMaxC": 26.0,
+            "temperatureMinC": 19.4
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "718506d348b7e865831aa0d13a57957ad1002d00343014ec1d716d95525d52f6",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 11.7,
+            "et0Mm": 3.17,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 19.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "bb55f2486d512dc22fa581561cb6eb2f3d175e2b23ae25af566590634748568e",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 9.7,
+            "et0Mm": 2.68,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 18.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3cb9c1f99f800ff06c7d3429784724069127a0a907542f1d42328b55174d2cf2",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.9,
+            "et0Mm": 3.61,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 19.4
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ff2b6ecefa4d6877b2dcd60826f146123de7e17517925fcaa7189eb98cb0f7d0",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.0,
+            "et0Mm": 3.65,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 19.5
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1e97af436d581269b8c9a40d52af275bfb8742794a70be25b37a62c749bacf55",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 11.6,
+            "et0Mm": 3.34,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 18.3
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "aa146e8bee9e45ce8d785d611ef4fe40383059c636ea02be0d78b2a06bde1199",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 7.0,
+            "et0Mm": 3.41,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "06c38f076b838a2fbe5310850b51f5edd295b80add6f2054dbaecbb97b5d4c22",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 4.8,
+            "et0Mm": 2.98,
+            "temperatureMaxC": 27.2,
+            "temperatureMinC": 18.5
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "bc337930e497b49e1b50cb32a375b41679246d2fa06a9ab780f2a4d4bd7687ce",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 4.7,
+            "et0Mm": 4.1,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 19.4
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1a0595d7e4b3d01f07d421f7d6331b10209c47143544e09fdca0d2727f7bf8cc",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 20.8,
+            "et0Mm": 1.57,
+            "temperatureMaxC": 23.4,
+            "temperatureMinC": 19.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ebdf1213b2f2cf8e1a5eba65746b5af1aa8e47e01771c945e1d5b5d3cafcb3f3",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 13.0,
+            "et0Mm": 3.32,
+            "temperatureMaxC": 27.8,
+            "temperatureMinC": 19.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "34d805bc4eb12e02a407e815aa2f918206f85f2139a3648de64d4c0a52538148",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 8.6,
+            "et0Mm": 2.83,
+            "temperatureMaxC": 26.2,
+            "temperatureMinC": 19.3
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "92681068fcf18537d2ad00e5de4b68d63016dadc43ea336d90d184ebd24a741e",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.9,
+            "et0Mm": 3.5,
+            "temperatureMaxC": 26.6,
+            "temperatureMinC": 18.9
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "cebb80d6b424681cde21556fd053fe20f45f86cc78152e3bc0f04778b3f571ae",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 8.0,
+            "et0Mm": 3.29,
+            "temperatureMaxC": 26.4,
+            "temperatureMinC": 18.3
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ff77776fbadcca30fe182c0154b5bb764ef7a4dfa78f7effc9f3374da9d3ef0c",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.4,
+            "et0Mm": 3.84,
+            "temperatureMaxC": 26.7,
+            "temperatureMinC": 19.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4e87343fc9d9ae5cc61a58413a552787f44ed93edb286138c16fe08e6bc7a21e",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 12.8,
+            "et0Mm": 3.3,
+            "temperatureMaxC": 27.6,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d6c554285a44fa7c694f5f49af6f56707cdef3a567b718ac5a034d45f151c09e",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 3.28,
+            "temperatureMaxC": 26.9,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "e0a457405a3170a2baa2282662b1401d5d4f3033c1fc3a77dcdc221cf275a38c",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.21,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a4a31bc2fe972503a4c1d4e69e6969a6f2e397b4b45ebcc0c9914ccb7068ae64",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.2,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 18.9
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3275bc80691b120e7af2765781822a1d0927a4654fc11d2be6b05b04c67cd747",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.04,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 19.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "cc56684c5fbb2365acea09541c2fc45730c08f91766c65ad607ac7557c60b585",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.63,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 18.1
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5a7e773fb7514a9c9808ba7f048870bd651bd1e2f97d668e38b050a23157137a",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 3.98,
+            "temperatureMaxC": 27.3,
+            "temperatureMinC": 18.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "84bdfecb725c0794a760bbe15798ae459a122f10793dd93ac064e65fb01540d8",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 6.6,
+            "et0Mm": 3.87,
+            "temperatureMaxC": 28.1,
+            "temperatureMinC": 18.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "dc44b6b7f8aaa0c7afd35e0406a583004de90eddf36401d8a752e12e9e052eec",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 3.99,
+            "temperatureMaxC": 27.7,
+            "temperatureMinC": 19.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-30",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "e8dea80151ceec77ee037dbd4e554cb32834b9cacc740f2b21a8f0d4e1c60f8c",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-30",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.6,
+            "et0Mm": 3.09,
+            "temperatureMaxC": 26.2,
+            "temperatureMinC": 18.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-10-31",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ac7d5ec29af29963fb054c01a714b3628544417929902c4d0bd711814b516ad3",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-10-31",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 11.0,
+            "et0Mm": 3.36,
+            "temperatureMaxC": 28.4,
+            "temperatureMinC": 18.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d378c6e2be979bc7b510f4852159129836c70589a2d330ca37a99176d40f53de",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.2,
+            "et0Mm": 3.82,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 19.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7ee158cbe5a139b529eb0cc19482c90fbd2b6fe3b2c2350ea6ffb920e3c22778",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 4.7,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 26.6,
+            "temperatureMinC": 18.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "0007575a7eb66388ecc41fce50a4f20dc536935b35a4a77d7e8966a645895ba3",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 3.6,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 26.9,
+            "temperatureMinC": 18.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f7f4d0478428b3f8009732a7fe703353b5903cd0c8c979b01d892ffacc1e6195",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.8,
+            "et0Mm": 3.85,
+            "temperatureMaxC": 27.5,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c52e2d14ed6e03737c65ce618815bcf331f71d3435f8b50ee121040fbb78c1ac",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.45,
+            "temperatureMaxC": 28.1,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9f5d532a0c4927d5b1f77232c493b78a603ed1f5236745fda4489be11481a0f2",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.01,
+            "temperatureMaxC": 27.8,
+            "temperatureMinC": 18.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "64b0caf00d2b2da0ffb161656e0decab604094a74603fe0646f205a4d6a34bb8",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.7,
+            "et0Mm": 3.84,
+            "temperatureMaxC": 27.0,
+            "temperatureMinC": 18.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "dbcf563c80f5f440f375bf76258d31962b2fa210107c58814be02d37e3de31d1",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 4.19,
+            "temperatureMaxC": 27.8,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "99296a0a08790d28c713508e14b35556485b966e5ba775ee0af4947e233d9fef",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.18,
+            "temperatureMaxC": 28.4,
+            "temperatureMinC": 17.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "8add3c10318594ff4f87bcd7f79c7ea1f1817e8fa5c8c389b6aa8ee99658359d",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.5,
+            "et0Mm": 3.57,
+            "temperatureMaxC": 26.3,
+            "temperatureMinC": 18.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "51ed7595b73cb10e67424eb7d4cb9f8db7c12cad8430114d3fc05ba0b6cd750e",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.5,
+            "et0Mm": 3.08,
+            "temperatureMaxC": 26.3,
+            "temperatureMinC": 17.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "810c52d539e46e9ed1373e161078485411765421d59a66d80762f71c54b51fd8",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.8,
+            "et0Mm": 2.97,
+            "temperatureMaxC": 25.3,
+            "temperatureMinC": 19.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "0b68227563afa1ff6c1cfb8567264e7f6c2f58a67b11dc9603f65aa58d6420f6",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.6,
+            "et0Mm": 3.31,
+            "temperatureMaxC": 26.7,
+            "temperatureMinC": 18.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b63ca6f4f02d89f5fba4fee14b9e8581c413abe6208d952e441623cbe3f14c83",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.8,
+            "et0Mm": 3.78,
+            "temperatureMaxC": 28.1,
+            "temperatureMinC": 19.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "20ad1e1e70f3b6c51c1fc424c4f8030cf8b8c0fce09c3b0181e6108c2000a325",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 5.6,
+            "et0Mm": 3.72,
+            "temperatureMaxC": 27.4,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "fe11d61961ea2371e65614ec306b0a96625dd3353b50cdd7ed19120876695531",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.14,
+            "temperatureMaxC": 28.3,
+            "temperatureMinC": 19.2
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d60b93c0b4e42ab3f9fa48d14385e89ccd9e521c540342c119bc3e33ecbdea99",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.08,
+            "temperatureMaxC": 27.9,
+            "temperatureMinC": 17.4
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1666369398690346e1afdd160fa8e580f05024438be9da73bb3476c4e738b0aa",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.59,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 17.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9acf92426a9d0e54adfb1a716709300acbe32dde5f1b9a0f05829f8321a34f1d",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.14,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 18.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7c1a9548e48e7ba30408a274b869a56ffc3c86ca6704979dbc17bb65d7c4cdff",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.11,
+            "temperatureMaxC": 29.0,
+            "temperatureMinC": 17.9
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ee9158775788d4dba93a2059d97d6ead7814506b71bcfd48790c66a92758ad5c",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 3.48,
+            "temperatureMaxC": 28.0,
+            "temperatureMinC": 17.6
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b842b5948387544a0499ebc714b2a153f526e4d14af899ac36e616d5f0aa65b4",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.02,
+            "temperatureMaxC": 28.4,
+            "temperatureMinC": 17.7
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "480cccc033296f1e7dff5b0388e77875fea47fdcc67daa0c7644526c148a70a6",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.15,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 19.1
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3be0dd1cfc1f937387e36004fd7e6bd39ed2782f85114538dd49a3d3e96d5abf",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 3.65,
+            "temperatureMaxC": 28.2,
+            "temperatureMinC": 17.5
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7613fe7f8c7d9362c109465703c4010c9b8ead9a5f4efa60bd22031927020fb8",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 4.05,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 17.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a7482732aeb91d2baa76cc40a12f5d1ea83fc85ac759ff2355384807c2dd3021",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 2.5,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 28.6,
+            "temperatureMinC": 18.8
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1c231bfc3a0c1790c141368bcab3d2f5cd56019ea1a5316f64b256f38942be83",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 14.7,
+            "et0Mm": 1.66,
+            "temperatureMaxC": 25.2,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "85e36e8aa06030699bfd0d7289ab59de88e5792b5b0271dc456724a0bed9dba7",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 75.3,
+            "et0Mm": 2.26,
+            "temperatureMaxC": 26.2,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#ld-dl#REANALYSIS",
+        "SK": "DATE#2026-11-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "ld-dl",
+        "marketRegionId": "lam-dong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7b62f95b35b8e2845180f23c837e8dafcce3128ed0df8aceae7bc8be2b119b5b",
+        "fetchedAt": "2026-12-06T09:22:35.966679Z",
+        "validDate": "2026-11-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 11.58,
+            "longitude": 108.08
+        },
+        "returnedLocation": {
+            "latitude": 11.5,
+            "longitude": 108.0
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 2.65,
+            "temperatureMaxC": 26.7,
+            "temperatureMinC": 18.7
+        }
+    }
+]

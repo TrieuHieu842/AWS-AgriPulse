@@ -1,0 +1,1802 @@
+[
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "61b8f506f4af7218eb91b8f0bf0b3a5edf32c1846adc89d4a6e384af7698e6e2",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.6,
+            "et0Mm": 4.27,
+            "temperatureMaxC": 31.6,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "01528175be36b820e68452960ea816327ced08b5112198313dad00467474a27b",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 1.4,
+            "et0Mm": 4.07,
+            "temperatureMaxC": 30.5,
+            "temperatureMinC": 22.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "13e34a22d5a3c5729834fe848037eef8bc99a5d685166bbbcd30c0f906da32c8",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 6.3,
+            "et0Mm": 3.77,
+            "temperatureMaxC": 31.0,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5abd568598050e916d6bc6607a234def04e016753918d741387742ea2213c019",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 4.2,
+            "et0Mm": 3.47,
+            "temperatureMaxC": 28.9,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "0c30709e32ddc582d76fc3653ae29f03830a72cc35b5026d8d100f4acff71db6",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 7.0,
+            "et0Mm": 3.5,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "62189ef36d90008bbdc4eea12d79e01a919a132a6b5220864fc23bbde2719aeb",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 2.3,
+            "et0Mm": 3.32,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7fe1560a846129bb47beedd0df7bb5b00a81c53c61562fc640d9ba6c5230067f",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 5.7,
+            "et0Mm": 3.23,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 21.5
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "77836bcb389e2b574d07afb79e1783a0afafd5cdf652058babb3725594d9ffbd",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 14.0,
+            "et0Mm": 3.16,
+            "temperatureMaxC": 29.2,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "767bd342992786e632c39f8f726560ba48bc1e33c39a4a3f1ea309c6d5da05d6",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 4.0,
+            "et0Mm": 3.5,
+            "temperatureMaxC": 31.0,
+            "temperatureMinC": 21.3
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "25a22677bc13e30d42cd42de4c6d22f9660cd31c62a9cea8c1b1f7480a6e8992",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 5.5,
+            "et0Mm": 3.57,
+            "temperatureMaxC": 30.9,
+            "temperatureMinC": 21.5
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "76884b5bba8835ffcffd0e19e69f80f3ce229b5952f7bb86629179d9c745bae2",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 9.3,
+            "et0Mm": 3.61,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "510873a09e047debf448d04061a3a3b81f4d6f2c4e25d2267ee585220719ae68",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 7.9,
+            "et0Mm": 3.27,
+            "temperatureMaxC": 31.1,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "80aec7205542f5ba61a462196e010af17877d5884c80db3ec58fd4f52b4e4177",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 3.6,
+            "et0Mm": 2.86,
+            "temperatureMaxC": 29.5,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "fdae20c274d9c4694901e779c3515087a9c94f6f2b6d664b9d8fc5e9866f3e4e",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 10.4,
+            "et0Mm": 4.1,
+            "temperatureMaxC": 30.5,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "cff9b9382c56bf4bf50c8b6c3e4e7cc2cd0204491979a3c06c86b7240a38e2df",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 8.4,
+            "et0Mm": 1.78,
+            "temperatureMaxC": 26.8,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d65a5edc03069029df8653b896155d55cd76b0b0e1d4308184eaf45a710ca021",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 4.8,
+            "et0Mm": 3.67,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 21.3
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b7e60aa8a3a7f87de071df1654c6084d65448a20de6f742e1cb518db9e12d78e",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 16.6,
+            "et0Mm": 3.12,
+            "temperatureMaxC": 30.6,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "9e8e3648d768f2e03ad5017fc7b56b1b73533aec272f1b74fe02ac1b396ff65d",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 9.0,
+            "et0Mm": 3.43,
+            "temperatureMaxC": 31.1,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f482b2671251b1c43f19956aca101cf8573479113ea5196022fe2413893041fa",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 20.3,
+            "et0Mm": 3.31,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "e35b88309f15011e31921d90015131ded3c7c9ee4ba72affc0b1ad29ff310866",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 8.4,
+            "et0Mm": 3.89,
+            "temperatureMaxC": 30.1,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d9d914ec8c9619fcb02b15c4451402e3b102df2e454fc5f34e62c05d326825c0",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 10.3,
+            "et0Mm": 3.58,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "e239e8bee4b081ff5bd6301b0f556d5dbadbd77c5f3b47415cf2c9873815c75f",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 1.7,
+            "et0Mm": 3.38,
+            "temperatureMaxC": 30.1,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "2b4ce892a97cf25a1b918be1d0621c7d077c1b65ced8f4e7011e81f261f64da1",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.79,
+            "temperatureMaxC": 31.3,
+            "temperatureMinC": 22.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "240bf97073db5b91e4ca44b08c550f23480ca8b62db13af33621c4e64b3bfceb",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.57,
+            "temperatureMaxC": 31.3,
+            "temperatureMinC": 20.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f697f6c785a40bf6f4f66f9b9c2e3b808d1a57d058cfa307069c1603ba49415d",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.29,
+            "temperatureMaxC": 30.8,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4f0f19b313d5072a3f45f25cd4fb69eaf9b957eb83f0e400b29bd8a959efb5c5",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.82,
+            "temperatureMaxC": 31.5,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a6ff05ad11172241602246a5f6c143049a63220e7f273864ce86fda4c5887922",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.8,
+            "et0Mm": 4.08,
+            "temperatureMaxC": 29.8,
+            "temperatureMinC": 20.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4d4f95d8f7b2b1cd51e8b05950e3410e60e671348ce858651f42204795a5f7f4",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 9.8,
+            "et0Mm": 3.89,
+            "temperatureMaxC": 31.0,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "85caecae0ee60d5148e135c7d3d171ff3f7aee77e27a99482d3cec6d34e94a75",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 3.4,
+            "et0Mm": 3.97,
+            "temperatureMaxC": 30.8,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-30",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7b375f08e652bb9fe94f3eeb6f28348643f041c019298e1a2c15e4c5e3fbc2e6",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-30",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 6.0,
+            "et0Mm": 3.21,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-10-31",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "41a401f77b18874e04ca9f2a0c8813083904da3955093a0046047b3b6bbd2772",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-10-31",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 6.6,
+            "et0Mm": 3.31,
+            "temperatureMaxC": 30.4,
+            "temperatureMinC": 19.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-01",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "dfabfe86eca1567b8cf4b63d9e60d337d78a12a3b054509d9e71daf510a534b6",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-01",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.54,
+            "temperatureMaxC": 30.8,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-02",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "db2a3b2cfb408ad7f25de8f2f0627814929e9bd8b64c6b3a5c2c4ad35b468691",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-02",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 6.8,
+            "et0Mm": 3.78,
+            "temperatureMaxC": 30.0,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-03",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "4c16a8916c026e2942be09063e1fbb7953e6a5b2d4e142706325720fd3d9f7cf",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-03",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 6.5,
+            "et0Mm": 3.28,
+            "temperatureMaxC": 30.3,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-04",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "26190d80c098b8acce74beb10c8e3e12ce4fcc25249c032869207fba48196e85",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-04",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 2.2,
+            "et0Mm": 3.93,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 20.7
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-05",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "cac07513af9e9804cb11405e0f34c3c223b1cfd5372fa4e87927d2c2a965034c",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-05",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.37,
+            "temperatureMaxC": 31.1,
+            "temperatureMinC": 20.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-06",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3553dffc90d1aa85a292b07aed2051a28be52d9ed6e76f62c63b540e8f6c0418",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-06",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 4.12,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 19.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-07",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "161050b20770d5c1f99fd094d07a2b927160436ef18c6e04acf6daa4280eae45",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-07",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 3.1,
+            "et0Mm": 4.02,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-08",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "02875ed8b158b59bf4783886b94196ddb3733aaffdcdec6f3556c966b12ff502",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-08",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.3,
+            "et0Mm": 4.12,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-09",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "6369aeac5c87f38b26cda526102be7fbcc3251d155e48f1aa04da4e6b4a60144",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-09",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.9,
+            "et0Mm": 4.15,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 21.4
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-10",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "a72560fecd3fb24c790aa5d5126573cfa4bfde3eacd2a05878703304233d8199",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-10",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.4,
+            "et0Mm": 3.41,
+            "temperatureMaxC": 27.6,
+            "temperatureMinC": 21.2
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-11",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "f55dce28a4f0151552f3a0713d64d39ddc9643b02c9561f6544cbb4013a57b62",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-11",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 12.9,
+            "et0Mm": 2.9,
+            "temperatureMaxC": 28.3,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-12",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "3d441dd5f4f21e91c3eb25ef928c7aff770e5b2d0fa7976b422e43be09aa13d7",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-12",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 3.9,
+            "et0Mm": 2.77,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-13",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "13d77b555c227a869bac0f66f2f2584d590096dd29c089988303c7bb45602130",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-13",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 16.2,
+            "et0Mm": 2.9,
+            "temperatureMaxC": 30.0,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-14",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "24483f6e4281ec2c7ad4ea3e4f75ce0779dbe96e4180a5e440323f9a51ffbbcc",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-14",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 2.2,
+            "et0Mm": 3.61,
+            "temperatureMaxC": 30.6,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-15",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "051ef472d60ecb9ae9bdd03ffa0b79b5b257d6f0feb22452515a5d66b0397e64",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-15",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 1.1,
+            "et0Mm": 3.85,
+            "temperatureMaxC": 29.8,
+            "temperatureMinC": 21.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-16",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "c8d3ba09fce1a2afe58c011424f104c349d1cd4df1f3f986089caea15576fa24",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-16",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.6,
+            "et0Mm": 3.81,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-17",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "fb42e8091037498c0495fd25067902d7bcc7818d8e3c7bacd72e648f9802355f",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-17",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.1,
+            "et0Mm": 4.07,
+            "temperatureMaxC": 30.7,
+            "temperatureMinC": 20.3
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-18",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "bc1aedf3260a37a464b724fcd38b5c22d082e9e70481767c05cbc7c3973224b7",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-18",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.54,
+            "temperatureMaxC": 31.0,
+            "temperatureMinC": 20.4
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-19",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "d6f7b6423ac138c760d9f6f07b670c1f39bf13759f1013a4d7272a95b9537639",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-19",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.2,
+            "et0Mm": 3.57,
+            "temperatureMaxC": 29.1,
+            "temperatureMinC": 21.0
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-20",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "7589f001057764c6c4f4fd65ebd08fad1bc6781a4eb257172a53d24c1c08d4ed",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-20",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.28,
+            "temperatureMaxC": 29.6,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-21",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "58d0be0d78505e522710b206a85d3ffe0da14b107c9de8570fb4a1e386e06e14",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-21",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.29,
+            "temperatureMaxC": 28.8,
+            "temperatureMinC": 20.6
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-22",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1d74198b38183cb70c906595f56ebcd79abd17f06a08aec32d08f0cbcd772997",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-22",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.1,
+            "temperatureMaxC": 29.7,
+            "temperatureMinC": 19.8
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-23",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "008c084b04e6ac7225222355036f8a80d44a74417b97bcc5936af55171012e14",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-23",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 4.37,
+            "temperatureMaxC": 30.1,
+            "temperatureMinC": 20.8
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-24",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "be63b29b251c861fab7074e83040b1fdd1bdcb3d654d9b401fbdb65ab90e6ce9",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-24",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.5,
+            "et0Mm": 3.4,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 20.5
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-25",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "5003f895e6524147e53728f791dadf81c9275219787b1fdfed4673b89510b50e",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-25",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 0.0,
+            "et0Mm": 3.97,
+            "temperatureMaxC": 30.0,
+            "temperatureMinC": 20.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-26",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "ed46c179dbcb8f6aab6374085766be81d38455045e08e1ff9a2ccc87bf0cca6d",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-26",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 1.0,
+            "et0Mm": 3.12,
+            "temperatureMaxC": 29.3,
+            "temperatureMinC": 21.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-27",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "b51d9e0f1993c664ffd21cb522e0333dc3d4eda13634d09d2f4bba2c6032f592",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-27",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 7.7,
+            "et0Mm": 1.98,
+            "temperatureMaxC": 27.6,
+            "temperatureMinC": 21.9
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-28",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1fba80d2be47a49df176be2360ee45985255fb36ced0583d0b40c54a5aefcb0a",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-28",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 46.7,
+            "et0Mm": 2.22,
+            "temperatureMaxC": 30.2,
+            "temperatureMinC": 22.1
+        }
+    },
+    {
+        "PK": "WEATHER#dn-gn#REANALYSIS",
+        "SK": "DATE#2026-11-29",
+        "schemaVersion": 1,
+        "isFixture": true,
+        "weatherRegionId": "dn-gn",
+        "marketRegionId": "dak-nong",
+        "dataType": "REANALYSIS",
+        "source": "open-meteo",
+        "model": "era5",
+        "snapshotId": "1ec610f408684c3e54705c581af5da079ddab402b3997dfe5392dc906e67fe19",
+        "fetchedAt": "2026-12-06T09:22:35.077735Z",
+        "validDate": "2026-11-29",
+        "modelRunAt": null,
+        "timezone": "UTC",
+        "requestedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.69
+        },
+        "returnedLocation": {
+            "latitude": 12.0,
+            "longitude": 107.75
+        },
+        "weather": {
+            "precipitationMm": 5.1,
+            "et0Mm": 2.03,
+            "temperatureMaxC": 28.7,
+            "temperatureMinC": 21.6
+        }
+    }
+]
