@@ -13,10 +13,10 @@ Parameters:
     Default: fixture
   ConfigurationTableName:
     Type: String
-    Default: ""
+    Default: agripulse-dev-tv2-Configuration
   InsightsTableName:
     Type: String
-    Default: ""
+    Default: agripulse-dev-tv2-RegionalInsights
 
 Globals:
   Function:
