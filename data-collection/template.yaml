@@ -1,0 +1,516 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+
+Description: AgriPulse AI - Data Collection Stack
+
+# ==========================================
+# Parameters
+# ==========================================
+
+Parameters:
+
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues:
+      - dev
+      - int
+
+  PriceCollectionEnabled:
+    Type: String
+    Default: 'false'
+    AllowedValues:
+      - 'true'
+      - 'false'
+
+  EnableWeatherSchedules:
+    Type: String
+    Default: 'false'
+    AllowedValues:
+      - 'true'
+      - 'false'
+
+  EnablePriceSchedule:
+    Type: String
+    Default: 'false'
+    AllowedValues:
+      - 'true'
+      - 'false'
+
+# ==========================================
+# Conditions
+# ==========================================
+
+Conditions:
+
+  WeatherSchedulesEnabled:
+    !Equals [!Ref EnableWeatherSchedules, 'true']
+
+  PriceScheduleEnabled:
+    !And
+      - !Equals [!Ref EnablePriceSchedule, 'true']
+      - !Equals [!Ref PriceCollectionEnabled, 'true']
+
+# ==========================================
+# Resources
+# ==========================================
+
+Resources:
+
+  # ========================================
+  # 1. DynamoDB - SourceData
+  # ========================================
+
+  SourceDataTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub agripulse-${Environment}-source-data
+
+      BillingMode: PAY_PER_REQUEST
+
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+
+      StreamSpecification:
+        StreamViewType: NEW_IMAGE
+
+      TimeToLiveSpecification:
+        AttributeName: expiresAt
+        Enabled: true
+
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV1
+
+  # ========================================
+  # 2. SQS - Scheduler Dead Letter Queue
+  # ========================================
+
+  SchedulerDLQ:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub agripulse-${Environment}-scheduler-dlq
+
+      MessageRetentionPeriod: 1209600
+
+      SqsManagedSseEnabled: true
+
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV1
+
+  # ========================================
+  # 3. SQS - Lambda Failure Queue
+  # ========================================
+
+  CollectorFailureQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub agripulse-${Environment}-collector-failures
+
+      MessageRetentionPeriod: 1209600
+
+      SqsManagedSseEnabled: true
+
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV1
+
+  # ========================================
+  # 4. Lambda - DataCollector
+  # ========================================
+
+  DataCollectorFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: !Sub agripulse-${Environment}-data-collector
+
+      CodeUri: build/lambda/
+
+      Handler: src.app.lambda_handler
+
+      Runtime: python3.12
+
+      Architectures:
+        - x86_64
+
+      MemorySize: 256
+
+      Timeout: 120
+
+      Environment:
+        Variables:
+          SOURCE_TABLE_NAME: !Ref SourceDataTable
+          APP_ENV: !Ref Environment
+          PRICE_COLLECTION_ENABLED: !Ref PriceCollectionEnabled
+
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Sid: SourceDataAccess
+              Effect: Allow
+              Action:
+                - dynamodb:GetItem
+                - dynamodb:PutItem
+                - dynamodb:UpdateItem
+                - dynamodb:ConditionCheckItem
+              Resource: !GetAtt SourceDataTable.Arn
+
+            - Sid: SendCollectorFailure
+              Effect: Allow
+              Action:
+                - sqs:SendMessage
+              Resource: !GetAtt CollectorFailureQueue.Arn
+
+      EventInvokeConfig:
+        MaximumEventAgeInSeconds: 900
+        MaximumRetryAttempts: 1
+        DestinationConfig:
+          OnFailure:
+            Type: SQS
+            Destination: !GetAtt CollectorFailureQueue.Arn
+
+      Tags:
+        Project: AgriPulse
+        Environment: !Ref Environment
+        Owner: TV1
+
+  # ========================================
+  # 5. CloudWatch - Lambda Log Group
+  # ========================================
+
+  DataCollectorLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${DataCollectorFunction}
+
+      RetentionInDays: 7
+
+  # ========================================
+  # 6. EventBridge Scheduler Group
+  # ========================================
+
+  SchedulerGroup:
+    Type: AWS::Scheduler::ScheduleGroup
+    Properties:
+      Name: !Sub agripulse-${Environment}-data
+
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV1
+
+  # ========================================
+  # 7. IAM - Scheduler Execution Role
+  # ========================================
+
+  SchedulerExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: scheduler.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnEquals:
+                aws:SourceArn: !GetAtt SchedulerGroup.Arn
+
+      Policies:
+        - PolicyName: InvokeDataCollector
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: InvokeCollector
+                Effect: Allow
+                Action:
+                  - lambda:InvokeFunction
+                Resource: !GetAtt DataCollectorFunction.Arn
+
+              - Sid: SendSchedulerFailure
+                Effect: Allow
+                Action:
+                  - sqs:SendMessage
+                Resource: !GetAtt SchedulerDLQ.Arn
+
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV1
+
+  # ========================================
+  # 8. Scheduler - Current Weather
+  # Every 30 minutes
+  # ========================================
+
+  CurrentWeatherSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub agripulse-${Environment}-current
+
+      GroupName: !Ref SchedulerGroup
+
+      Description: Collect current weather every 30 minutes
+
+      ScheduleExpression: rate(30 minutes)
+
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+
+      State: !If
+        - WeatherSchedulesEnabled
+        - ENABLED
+        - DISABLED
+
+      Target:
+        Arn: !GetAtt DataCollectorFunction.Arn
+
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+
+        Input: '{"job":"current"}'
+
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+
+        DeadLetterConfig:
+          Arn: !GetAtt SchedulerDLQ.Arn
+
+  # ========================================
+  # 9. Scheduler - Forecast Weather
+  # Every 3 hours
+  # ========================================
+
+  ForecastWeatherSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub agripulse-${Environment}-forecast
+
+      GroupName: !Ref SchedulerGroup
+
+      Description: Collect seven-day weather forecast
+
+      ScheduleExpression: rate(3 hours)
+
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+
+      State: !If
+        - WeatherSchedulesEnabled
+        - ENABLED
+        - DISABLED
+
+      Target:
+        Arn: !GetAtt DataCollectorFunction.Arn
+
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+
+        Input: '{"job":"forecast"}'
+
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+
+        DeadLetterConfig:
+          Arn: !GetAtt SchedulerDLQ.Arn
+
+  # ========================================
+  # 10. Scheduler - Coffee Price
+  # 06:00, 10:00, 14:00, 18:00 Vietnam time
+  # ========================================
+
+  CoffeePriceSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub agripulse-${Environment}-price
+
+      GroupName: !Ref SchedulerGroup
+
+      Description: Collect domestic Robusta coffee prices
+
+      ScheduleExpression: cron(0 6,10,14,18 * * ? *)
+
+      ScheduleExpressionTimezone: Asia/Ho_Chi_Minh
+
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+
+      State: !If
+        - PriceScheduleEnabled
+        - ENABLED
+        - DISABLED
+
+      Target:
+        Arn: !GetAtt DataCollectorFunction.Arn
+
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+
+        Input: '{"job":"price"}'
+
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+
+        DeadLetterConfig:
+          Arn: !GetAtt SchedulerDLQ.Arn
+
+  # ========================================
+  # 11. Scheduler - Historical Weather
+  # 01:00 Vietnam time
+  # ========================================
+
+  HistoricalWeatherSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub agripulse-${Environment}-historical
+
+      GroupName: !Ref SchedulerGroup
+
+      Description: Collect historical weather reanalysis
+
+      ScheduleExpression: cron(0 1 * * ? *)
+
+      ScheduleExpressionTimezone: Asia/Ho_Chi_Minh
+
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+
+      State: !If
+        - WeatherSchedulesEnabled
+        - ENABLED
+        - DISABLED
+
+      Target:
+        Arn: !GetAtt DataCollectorFunction.Arn
+
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+
+        Input: '{"job":"historical","days":7}'
+
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+
+        DeadLetterConfig:
+          Arn: !GetAtt SchedulerDLQ.Arn
+
+  # ========================================
+  # 12. Scheduler - Forecast Verification
+  # 02:00 Vietnam time
+  # ========================================
+
+  ForecastVerificationSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub agripulse-${Environment}-verification
+
+      GroupName: !Ref SchedulerGroup
+
+      Description: Collect forecast verification data
+
+      ScheduleExpression: cron(0 2 * * ? *)
+
+      ScheduleExpressionTimezone: Asia/Ho_Chi_Minh
+
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+
+      State: !If
+        - WeatherSchedulesEnabled
+        - ENABLED
+        - DISABLED
+
+      Target:
+        Arn: !GetAtt DataCollectorFunction.Arn
+
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+
+        Input: '{"job":"verification","days":7}'
+
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+
+        DeadLetterConfig:
+          Arn: !GetAtt SchedulerDLQ.Arn
+
+# ==========================================
+# Outputs - Integration Contract
+# ==========================================
+
+Outputs:
+
+  SourceTableName:
+    Description: SourceData DynamoDB table name
+    Value: !Ref SourceDataTable
+
+  SourceTableArn:
+    Description: SourceData DynamoDB table ARN
+    Value: !GetAtt SourceDataTable.Arn
+
+  SourceStreamArn:
+    Description: SourceData DynamoDB Stream ARN
+    Value: !GetAtt SourceDataTable.StreamArn
+
+  DataCollectorFunctionName:
+    Description: DataCollector Lambda function name
+    Value: !Ref DataCollectorFunction
+
+  DataCollectorFunctionArn:
+    Description: DataCollector Lambda function ARN
+    Value: !GetAtt DataCollectorFunction.Arn
+
+  SchedulerGroupName:
+    Description: Data collection schedule group
+    Value: !Ref SchedulerGroup
+
+  SchedulerGroupArn:
+    Description: Data collection schedule group ARN
+    Value: !GetAtt SchedulerGroup.Arn
+
+  SchedulerDLQUrl:
+    Description: Scheduler delivery failure queue URL
+    Value: !Ref SchedulerDLQ
+
+  SchedulerDLQArn:
+    Description: Scheduler delivery failure queue ARN
+    Value: !GetAtt SchedulerDLQ.Arn
+
+  CollectorFailureQueueUrl:
+    Description: Lambda execution failure queue URL
+    Value: !Ref CollectorFailureQueue
+
+  CollectorFailureQueueArn:
+    Description: Lambda execution failure queue ARN
+    Value: !GetAtt CollectorFailureQueue.Arn
