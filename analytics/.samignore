@@ -1,0 +1,12 @@
+.venv/
+.aws-sam/
+tests/
+scripts/
+docs/
+fixtures/
+requirements-dev.txt
+samconfig.toml
+.gitignore
+.pytest_cache/
+__pycache__/
+*.pyc

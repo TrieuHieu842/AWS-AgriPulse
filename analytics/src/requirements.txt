@@ -1,0 +1,2 @@
+# Runtime dependencies for AnalysisEngine (Python 3.12).
+# boto3/botocore are provided by the AWS Lambda Python 3.12 runtime.

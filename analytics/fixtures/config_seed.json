@@ -1,0 +1,149 @@
+{
+  "regions": [
+    {
+      "PK": "REGIONS",
+      "SK": "REGION#dl-bmt",
+      "weatherRegionId": "dl-bmt",
+      "marketRegionId": "dak-lak",
+      "seriesId": "robusta-domestic",
+      "forecastModel": "gfs_seamless",
+      "name": "Buôn Ma Thuột",
+      "latitude": 12.67,
+      "longitude": 108.04
+    },
+    {
+      "PK": "REGIONS",
+      "SK": "REGION#dl-bh",
+      "weatherRegionId": "dl-bh",
+      "marketRegionId": "dak-lak",
+      "seriesId": "robusta-domestic",
+      "forecastModel": "gfs_seamless",
+      "name": "Buôn Hồ",
+      "latitude": 12.92,
+      "longitude": 108.27
+    },
+    {
+      "PK": "REGIONS",
+      "SK": "REGION#dn-gn",
+      "weatherRegionId": "dn-gn",
+      "marketRegionId": "dak-nong",
+      "seriesId": "robusta-domestic",
+      "forecastModel": "gfs_seamless",
+      "name": "Gia Nghĩa",
+      "latitude": 12.00,
+      "longitude": 107.69
+    },
+    {
+      "PK": "REGIONS",
+      "SK": "REGION#ld-dl",
+      "weatherRegionId": "ld-dl",
+      "marketRegionId": "lam-dong",
+      "seriesId": "robusta-domestic",
+      "forecastModel": "gfs_seamless",
+      "name": "Di Linh",
+      "latitude": 11.58,
+      "longitude": 108.08
+    },
+    {
+      "PK": "REGIONS",
+      "SK": "REGION#gl-pl",
+      "weatherRegionId": "gl-pl",
+      "marketRegionId": "gia-lai",
+      "seriesId": "robusta-domestic",
+      "forecastModel": "gfs_seamless",
+      "name": "Pleiku",
+      "latitude": 13.98,
+      "longitude": 108.00
+    }
+  ],
+  "rules": [
+    {
+      "PK": "RULE#RULE_DRY_WINDOW_CARE",
+      "SK": "VERSION#1",
+      "ruleId": "RULE_DRY_WINDOW_CARE",
+      "version": 1,
+      "priority": 10,
+      "seasonContext": "CHAM_SOC_QUANH_NAM",
+      "sensitiveToRain": true,
+      "reviewStatus": "APPROVED",
+      "thresholdType": "MVP_TECHNICAL_RULE",
+      "sourceReference": "WASI - Quy trình ICM cà phê vối (chọn thời điểm khô ráo kiểm tra/chăm sóc vườn)",
+      "condition": {
+        "requiresDryWindow": true
+      },
+      "message": "Dự báo có khung giờ khô ráo ban ngày liên tiếp; thuận lợi kiểm tra vườn, vệ sinh tán hoặc phơi sấy theo kế hoạch (xác nhận lại thời tiết thực tế tại vườn trước khi làm)."
+    },
+    {
+      "PK": "RULE#RULE_HARVEST_RAIN_COVER",
+      "SK": "VERSION#1",
+      "ruleId": "RULE_HARVEST_RAIN_COVER",
+      "version": 1,
+      "priority": 20,
+      "seasonContext": "THU_HOACH_PHOI_SAY",
+      "sensitiveToRain": false,
+      "reviewStatus": "APPROVED",
+      "thresholdType": "MVP_TECHNICAL_RULE",
+      "sourceReference": "WASI - Quy trình ICM cà phê vối (bảo quản sau thu hoạch mùa mưa)",
+      "condition": {
+        "months": [10, 11, 12, 1],
+        "requiresRainForecast": true
+      },
+      "message": "Đang trong giai đoạn thu hoạch/phơi cà phê và khu vực có khả năng mưa; chuẩn bị bạt che phủ, kiểm tra sân phơi và hạn chế phơi ngoài trời khi không chủ động thu gom."
+    },
+    {
+      "PK": "RULE#RULE_DRY_SEASON_SOIL_CHECK",
+      "SK": "VERSION#1",
+      "ruleId": "RULE_DRY_SEASON_SOIL_CHECK",
+      "version": 1,
+      "priority": 30,
+      "seasonContext": "MUA_KHO_PHAN_HOA_MAM_HOA",
+      "sensitiveToRain": false,
+      "reviewStatus": "APPROVED",
+      "thresholdType": "MVP_TECHNICAL_RULE",
+      "sourceReference": "WASI - Quy trình ICM cà phê vối & ThIRST (theo dõi ẩm độ đất mùa khô)",
+      "condition": {
+        "months": [1, 2, 3, 4],
+        "minWaterDeficit7dMm": 10.0
+      },
+      "message": "7 ngày gần nhất lượng bốc thoát hơi tham chiếu (ET₀) vượt lượng mưa; cần kiểm tra trực tiếp độ ẩm đất vùng rễ và tình trạng phân hóa mầm hoa tại vườn."
+    },
+    {
+      "PK": "RULE#RULE_RAINY_DRAINAGE_INSPECT",
+      "SK": "VERSION#1",
+      "ruleId": "RULE_RAINY_DRAINAGE_INSPECT",
+      "version": 1,
+      "priority": 40,
+      "seasonContext": "PHAT_TRIEN_QUA_MUA_MUA",
+      "sensitiveToRain": false,
+      "reviewStatus": "APPROVED",
+      "thresholdType": "MVP_TECHNICAL_RULE",
+      "sourceReference": "WASI - Quy trình ICM cà phê vối (thoát nước và phòng nấm mùa mưa)",
+      "condition": {
+        "months": [5, 6, 7, 8, 9, 10],
+        "minRain24hMm": 15.0
+      },
+      "message": "Dự báo mưa lớn trong 24 giờ tới; kiểm tra rãnh thoát nước, hố tụ và thông thoáng tán cây để hạn chế úng cục bộ."
+    },
+    {
+      "PK": "RULE#RULE_GENERAL_FIELD_LOG",
+      "SK": "VERSION#1",
+      "ruleId": "RULE_GENERAL_FIELD_LOG",
+      "version": 1,
+      "priority": 90,
+      "seasonContext": "THEO_DOI_DONG_BO",
+      "sensitiveToRain": false,
+      "reviewStatus": "APPROVED",
+      "thresholdType": "MVP_SEASONAL_BASELINE",
+      "sourceReference": "WASI - Quy trình ICM cà phê vối (theo dõi sinh trưởng định kỳ)",
+      "condition": {},
+      "message": "Duy trì theo dõi trạng thái cây, sâu bệnh hại định kỳ tại vườn; các chỉ số thời tiết trên hệ thống chỉ mang tính tham khảo theo điểm đại diện khu vực."
+    }
+  ],
+  "rulesetMeta": {
+    "PK": "RULESET#active",
+    "SK": "META",
+    "version": 1,
+    "status": "APPROVED",
+    "note": "MVP 5 quy tắc Robusta tham chiếu WASI (không kê liều phân/thuốc hay lượng nước tưới)."
+  }
+}
