@@ -1,0 +1,18 @@
+{
+  "regions": [
+    {
+      "id": "dak-lak",
+      "name": "Đắk Lắk",
+      "weatherRegionId": "dl-bmt",
+      "marketRegionId": "dak-lak",
+      "enabled": true
+    },
+    {
+      "id": "gia-lai",
+      "name": "Gia Lai",
+      "weatherRegionId": "gl-pl",
+      "marketRegionId": "gia-lai",
+      "enabled": true
+    }
+  ]
+}

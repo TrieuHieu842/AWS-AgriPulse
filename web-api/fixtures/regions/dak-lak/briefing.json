@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "isFixture": true,
+  "regionId": "dak-lak",
+  "version": 1,
+  "generatedAt": "2026-12-08T10:00:00Z",
+  "expiresAt": "2026-12-08T12:00:00Z",
+  "status": "FRESH",
+  "price": {
+    "currentPrice": 105000,
+    "previousPrice": 104000,
+    "change": 1000,
+    "changePercent": 0.96,
+    "sma7": null,
+    "sma30": null,
+    "currency": "VND",
+    "unit": "kg"
+  },
+  "weather": {
+    "temperatureC": 26,
+    "precipitationMm": 0,
+    "humidityPercent": 75,
+    "windSpeedKmh": 8,
+    "status": "FRESH"
+  },
+  "advice": [],
+  "verification": null,
+  "waterBalance": null
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "isFixture": true,
+  "regionId": "gia-lai",
+  "version": 1,
+  "generatedAt": "2026-12-08T10:00:00Z",
+  "expiresAt": "2026-12-09T12:00:00Z",
+  "status": "FRESH",
+  "price": {
+    "currentPrice": 104500,
+    "previousPrice": 104500,
+    "change": 0,
+    "changePercent": 0,
+    "sma7": null,
+    "sma30": null,
+    "currency": "VND",
+    "unit": "kg"
+  },
+  "weather": {
+    "temperatureC": 25,
+    "precipitationMm": null,
+    "humidityPercent": null,
+    "windSpeedKmh": null,
+    "status": "UNAVAILABLE",
+    "validTime": null,
+    "source": "Fixture"
+  },
+  "advice": [],
+  "verification": null,
+  "waterBalance": null
+}
