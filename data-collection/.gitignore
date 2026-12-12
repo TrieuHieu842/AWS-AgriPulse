@@ -1,11 +1,13 @@
 # Python
 .venv/
+.venv312/
 __pycache__/
 *.pyc
 .pytest_cache/
 
 # AWS SAM
 .aws-sam/
+samconfig.toml
 
 # Credentials
 .env
@@ -18,6 +20,7 @@ credentials
 *.pem
 
 # IDE
+build/
 .vscode/
 .idea/
 
@@ -30,3 +33,4 @@ Thumbs.db
 
 # Locally collected market data
 local_data/
+

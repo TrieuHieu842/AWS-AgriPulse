@@ -1,0 +1,7 @@
+
+# AWS credentials
+*_credentials.csv
+*accessKeys.csv
+.env
+.env.*
+*.pem
