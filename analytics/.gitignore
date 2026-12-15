@@ -1,0 +1,9 @@
+.venv/
+.aws-sam/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+local_data/
+*.egg-info/
+.coverage
+htmlcov/

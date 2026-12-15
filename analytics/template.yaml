@@ -1,0 +1,502 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  AgriPulse v4 - TV2 Analytics Stack (AnalysisEngine, Configuration, RegionalInsights,
+  Outbox recovery tick, daily 06:30 digest, and DEV isolated SourceData/SQS fixtures).
+
+Parameters:
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues:
+      - dev
+      - int
+    Description: Deployment environment (dev creates isolated fixture SourceData & SQS; int connects TV1/TV4).
+
+  ScheduleState:
+    Type: String
+    Default: DISABLED
+    AllowedValues:
+      - DISABLED
+      - ENABLED
+    Description: EventBridge Scheduler state (DISABLED by default in DEV).
+
+  ExternalSourceTableName:
+    Type: String
+    Default: placeholder-source-table
+    Description: TV1 SourceData table name (required when Environment=int).
+
+  ExternalSourceTableArn:
+    Type: String
+    Default: arn:aws:dynamodb:ap-southeast-1:000000000000:table/placeholder
+    Description: TV1 SourceData table ARN (required when Environment=int).
+
+  ExternalSourceStreamArn:
+    Type: String
+    Default: arn:aws:dynamodb:ap-southeast-1:000000000000:table/placeholder/stream/2026-01-01T00:00:00.000
+    Description: TV1 SourceData DynamoDB Stream ARN (required when Environment=int).
+
+  ExternalQueueUrl:
+    Type: String
+    Default: https://sqs.ap-southeast-1.amazonaws.com/000000000000/placeholder
+    Description: TV4 SQS NotificationQueue URL (required when Environment=int).
+
+  ExternalQueueArn:
+    Type: String
+    Default: arn:aws:sqs:ap-southeast-1:000000000000:placeholder
+    Description: TV4 SQS NotificationQueue ARN (required when Environment=int).
+
+Conditions:
+  IsDev: !Equals [!Ref Environment, dev]
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Timeout: 60
+    MemorySize: 512
+    Architectures:
+      - x86_64
+
+Resources:
+  # ==========================================================================
+  # 1. DEV-ONLY ISOLATED FIXTURE RESOURCES (Skipped in INT)
+  # ==========================================================================
+  DevSourceDataTable:
+    Type: AWS::DynamoDB::Table
+    Condition: IsDev
+    Properties:
+      TableName: !Sub 'agripulse-${Environment}-tv2-SourceData'
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+      StreamSpecification:
+        StreamViewType: NEW_IMAGE
+      TimeToLiveSpecification:
+        AttributeName: expiresAt
+        Enabled: true
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  DevNotificationQueue:
+    Type: AWS::SQS::Queue
+    Condition: IsDev
+    Properties:
+      QueueName: !Sub 'agripulse-${Environment}-tv2-NotificationQueue'
+      VisibilityTimeout: 180
+      MessageRetentionPeriod: 345600
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  # ==========================================================================
+  # 2. TV2 OWNED TABLES & TECHNICAL DLQ (Created in both DEV and INT)
+  # ==========================================================================
+  ConfigurationTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub 'agripulse-${Environment}-tv2-Configuration'
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+      StreamSpecification:
+        StreamViewType: NEW_IMAGE
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  RegionalInsightsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: !Sub 'agripulse-${Environment}-tv2-RegionalInsights'
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: PK
+          AttributeType: S
+        - AttributeName: SK
+          AttributeType: S
+        - AttributeName: outboxPk
+          AttributeType: S
+        - AttributeName: outboxSk
+          AttributeType: S
+      KeySchema:
+        - AttributeName: PK
+          KeyType: HASH
+        - AttributeName: SK
+          KeyType: RANGE
+      GlobalSecondaryIndexes:
+        - IndexName: OutboxIndex
+          KeySchema:
+            - AttributeName: outboxPk
+              KeyType: HASH
+            - AttributeName: outboxSk
+              KeyType: RANGE
+          Projection:
+            ProjectionType: ALL
+      TimeToLiveSpecification:
+        AttributeName: ttlEpoch
+        Enabled: true
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  AnalyticsTechnicalDlq:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName: !Sub 'agripulse-${Environment}-tv2-AnalyticsTechnicalDlq'
+      MessageRetentionPeriod: 1209600
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  # ==========================================================================
+  # 3. LOG GROUP, IAM & ANALYSIS ENGINE LAMBDA
+  # ==========================================================================
+  AnalysisEngineLogGroup:
+    Type: AWS::Logs::LogGroup
+    Properties:
+      LogGroupName: !Sub '/aws/lambda/agripulse-${Environment}-tv2-AnalysisEngine'
+      RetentionInDays: 14
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  AnalysisEngineRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub 'agripulse-${Environment}-tv2-AnalysisEngineRole'
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: lambda.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: AnalysisEngineLeastPrivilege
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Sid: ReadSourceDataAndStream
+                Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:Query
+                  - dynamodb:DescribeStream
+                  - dynamodb:GetRecords
+                  - dynamodb:GetShardIterator
+                  - dynamodb:ListStreams
+                Resource:
+                  - !If [IsDev, !GetAtt DevSourceDataTable.Arn, !Ref ExternalSourceTableArn]
+                  - !If [IsDev, !GetAtt DevSourceDataTable.StreamArn, !Ref ExternalSourceStreamArn]
+              - Sid: ReadConfigurationAndStream
+                Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:Query
+                  - dynamodb:Scan
+                  - dynamodb:DescribeStream
+                  - dynamodb:GetRecords
+                  - dynamodb:GetShardIterator
+                  - dynamodb:ListStreams
+                Resource:
+                  - !GetAtt ConfigurationTable.Arn
+                  - !GetAtt ConfigurationTable.StreamArn
+              - Sid: ReadWriteRegionalInsightsAndOutbox
+                Effect: Allow
+                Action:
+                  - dynamodb:GetItem
+                  - dynamodb:PutItem
+                  - dynamodb:UpdateItem
+                  - dynamodb:Query
+                Resource:
+                  - !GetAtt RegionalInsightsTable.Arn
+                  - !Sub '${RegionalInsightsTable.Arn}/index/OutboxIndex'
+              - Sid: SendNotificationsAndTechnicalDlq
+                Effect: Allow
+                Action:
+                  - sqs:SendMessage
+                Resource:
+                  - !If [IsDev, !GetAtt DevNotificationQueue.Arn, !Ref ExternalQueueArn]
+                  - !GetAtt AnalyticsTechnicalDlq.Arn
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  AnalysisEngineFunction:
+    Type: AWS::Serverless::Function
+    DependsOn: AnalysisEngineLogGroup
+    Properties:
+      FunctionName: !Sub 'agripulse-${Environment}-tv2-AnalysisEngine'
+      CodeUri: ./
+      Handler: src.app.lambda_handler
+      Role: !GetAtt AnalysisEngineRole.Arn
+      Environment:
+        Variables:
+          ENVIRONMENT: !Ref Environment
+          SOURCE_TABLE_NAME: !If [IsDev, !Ref DevSourceDataTable, !Ref ExternalSourceTableName]
+          CONFIG_TABLE_NAME: !Ref ConfigurationTable
+          INSIGHTS_TABLE_NAME: !Ref RegionalInsightsTable
+          NOTIFICATION_QUEUE_URL: !If [IsDev, !Ref DevNotificationQueue, !Ref ExternalQueueUrl]
+      Tags:
+        Project: AgriPulse
+        Environment: !Ref Environment
+        Owner: TV2
+
+  # ==========================================================================
+  # 4. DYNAMODB STREAMS EVENT SOURCE MAPPINGS (With FilterCriteria)
+  # ==========================================================================
+  SourceDataStreamMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    Properties:
+      EventSourceArn: !If [IsDev, !GetAtt DevSourceDataTable.StreamArn, !Ref ExternalSourceStreamArn]
+      FunctionName: !Ref AnalysisEngineFunction
+      StartingPosition: LATEST
+      BatchSize: 25
+      MaximumBatchingWindowInSeconds: 2
+      MaximumRetryAttempts: 3
+      BisectBatchOnFunctionError: true
+      FunctionResponseTypes:
+        - ReportBatchItemFailures
+      DestinationConfig:
+        OnFailure:
+          Destination: !GetAtt AnalyticsTechnicalDlq.Arn
+      FilterCriteria:
+        Filters:
+          - Pattern: '{"eventName":["INSERT","MODIFY"],"dynamodb":{"NewImage":{"SK":{"S":["LATEST"]}}}}'
+          - Pattern: '{"eventName":["INSERT","MODIFY"],"dynamodb":{"NewImage":{"SK":{"S":[{"prefix":"DATE#"}]}}}}'
+
+  ConfigurationStreamMapping:
+    Type: AWS::Lambda::EventSourceMapping
+    Properties:
+      EventSourceArn: !GetAtt ConfigurationTable.StreamArn
+      FunctionName: !Ref AnalysisEngineFunction
+      StartingPosition: LATEST
+      BatchSize: 10
+      MaximumBatchingWindowInSeconds: 2
+      MaximumRetryAttempts: 3
+      BisectBatchOnFunctionError: true
+      FunctionResponseTypes:
+        - ReportBatchItemFailures
+      DestinationConfig:
+        OnFailure:
+          Destination: !GetAtt AnalyticsTechnicalDlq.Arn
+      FilterCriteria:
+        Filters:
+          - Pattern: '{"eventName":["INSERT","MODIFY"],"dynamodb":{"NewImage":{"PK":{"S":[{"prefix":"RULE#"},{"prefix":"RULESET#"},{"prefix":"REGION#"},"REGIONS"]}}}}'
+
+  # ==========================================================================
+  # 5. EVENTBRIDGE SCHEDULER (15-min Tick & 06:30 VN Morning Digest)
+  # ==========================================================================
+  SchedulerExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: !Sub 'agripulse-${Environment}-tv2-SchedulerRole'
+      AssumeRolePolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: scheduler.amazonaws.com
+            Action: sts:AssumeRole
+      Policies:
+        - PolicyName: InvokeAnalysisAndSendDlq
+          PolicyDocument:
+            Version: '2012-10-17'
+            Statement:
+              - Effect: Allow
+                Action: lambda:InvokeFunction
+                Resource: !GetAtt AnalysisEngineFunction.Arn
+              - Effect: Allow
+                Action: sqs:SendMessage
+                Resource: !GetAtt AnalyticsTechnicalDlq.Arn
+      Tags:
+        - Key: Project
+          Value: AgriPulse
+        - Key: Environment
+          Value: !Ref Environment
+        - Key: Owner
+          Value: TV2
+
+  FreshnessAndOutboxTickSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub 'agripulse-${Environment}-tv2-tick-15m'
+      Description: Two-step 15-minute job (freshness check + outbox PENDING recovery)
+      ScheduleExpression: rate(15 minutes)
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+      State: !Ref ScheduleState
+      Target:
+        Arn: !GetAtt AnalysisEngineFunction.Arn
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+        Input: '{"source":"scheduler","job":"tick"}'
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 300
+          MaximumRetryAttempts: 2
+        DeadLetterConfig:
+          Arn: !GetAtt AnalyticsTechnicalDlq.Arn
+
+  MorningDigestSchedule:
+    Type: AWS::Scheduler::Schedule
+    Properties:
+      Name: !Sub 'agripulse-${Environment}-tv2-digest-0630'
+      Description: Daily 06:30 Asia/Ho_Chi_Minh regional DIGEST briefing
+      ScheduleExpression: cron(30 6 * * ? *)
+      ScheduleExpressionTimezone: Asia/Ho_Chi_Minh
+      FlexibleTimeWindow:
+        Mode: 'OFF'
+      State: !Ref ScheduleState
+      Target:
+        Arn: !GetAtt AnalysisEngineFunction.Arn
+        RoleArn: !GetAtt SchedulerExecutionRole.Arn
+        Input: '{"source":"scheduler","job":"digest"}'
+        RetryPolicy:
+          MaximumEventAgeInSeconds: 900
+          MaximumRetryAttempts: 2
+        DeadLetterConfig:
+          Arn: !GetAtt AnalyticsTechnicalDlq.Arn
+
+  # ==========================================================================
+  # 6. CLOUDWATCH ALARMS
+  # ==========================================================================
+  AnalysisEngineErrorsAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub 'agripulse-${Environment}-tv2-AnalysisEngine-Errors'
+      AlarmDescription: Alert when AnalysisEngine Lambda records execution errors
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions:
+        - Name: FunctionName
+          Value: !Ref AnalysisEngineFunction
+      Statistic: Sum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  TechnicalDlqVisibleAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub 'agripulse-${Environment}-tv2-TechnicalDlq-Visible'
+      AlarmDescription: Alert when failed Stream/Scheduler events enter AnalyticsTechnicalDlq
+      Namespace: AWS/SQS
+      MetricName: ApproximateNumberOfMessagesVisible
+      Dimensions:
+        - Name: QueueName
+          Value: !GetAtt AnalyticsTechnicalDlq.QueueName
+      Statistic: Maximum
+      Period: 300
+      EvaluationPeriods: 1
+      Threshold: 1
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+  StreamIteratorAgeAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmName: !Sub 'agripulse-${Environment}-tv2-Stream-IteratorAge'
+      AlarmDescription: Alert when DynamoDB Stream processing lags behind
+      Namespace: AWS/Lambda
+      MetricName: IteratorAge
+      Dimensions:
+        - Name: FunctionName
+          Value: !Ref AnalysisEngineFunction
+      Statistic: Maximum
+      Period: 300
+      EvaluationPeriods: 2
+      Threshold: 300000
+      ComparisonOperator: GreaterThanOrEqualToThreshold
+      TreatMissingData: notBreaching
+
+Outputs:
+  ConfigurationTableName:
+    Description: Configuration DynamoDB table name
+    Value: !Ref ConfigurationTable
+
+  ConfigurationTableArn:
+    Description: Configuration DynamoDB table ARN
+    Value: !GetAtt ConfigurationTable.Arn
+
+  RegionalInsightsTableName:
+    Description: RegionalInsights DynamoDB table name (for TV3 and TV4)
+    Value: !Ref RegionalInsightsTable
+
+  RegionalInsightsTableArn:
+    Description: RegionalInsights DynamoDB table ARN (for TV3 and TV4)
+    Value: !GetAtt RegionalInsightsTable.Arn
+
+  AnalysisEngineFunctionName:
+    Description: AnalysisEngine Lambda function name
+    Value: !Ref AnalysisEngineFunction
+
+  AnalysisEngineFunctionArn:
+    Description: AnalysisEngine Lambda function ARN
+    Value: !GetAtt AnalysisEngineFunction.Arn
+
+  AnalyticsTechnicalDlqUrl:
+    Description: Analytics technical DLQ URL
+    Value: !Ref AnalyticsTechnicalDlq
+
+  DevSourceTableName:
+    Condition: IsDev
+    Description: Isolated DEV SourceData table name
+    Value: !Ref DevSourceDataTable
+
+  DevSourceStreamArn:
+    Condition: IsDev
+    Description: Isolated DEV SourceData Stream ARN
+    Value: !GetAtt DevSourceDataTable.StreamArn
+
+  DevNotificationQueueUrl:
+    Condition: IsDev
+    Description: Isolated DEV NotificationQueue URL
+    Value: !Ref DevNotificationQueue
