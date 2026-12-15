@@ -48,6 +48,21 @@ Dat bien moi truong Vite `VITE_API_URL` truoc build khi frontend goi API ngoai f
 
 Tat ca response phai co `Cache-Control: no-store`.
 
+INT adapter maps the public market-region IDs to the representative weather
+stations configured for the web app:
+
+| API region ID | Configuration `weatherRegionId` | `marketRegionId` |
+|---|---|---|
+| `dak-lak` | `dl-bmt` | `dak-lak` |
+| `gia-lai` | `gl-pl` | `gia-lai` |
+
+`Configuration` is read by key `REGIONS / REGION#<weatherRegionId>`, and
+`RegionalInsights` by `REGION#<weatherRegionId> / BRIEFING#LATEST`. The
+DynamoDB repository normalizes the TV2 nested price, weather, verification,
+advice and water-balance fields into the public API shape. If the selected
+representative station changes or another public region is added, update
+`REGION_WEATHER_IDS` in the repository and the frontend region selector together.
+
 ## Deploy DEV
 
 1. Kiem tra AWS profile va MFA:

@@ -142,6 +142,39 @@
   gap: 8px;
 }
 
+.forecast-list,
+.verification-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.forecast-item,
+.verification-item,
+.water-window {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f9fafb;
+  padding: 12px;
+}
+
+.forecast-item {
+  display: grid;
+  gap: 6px;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+.verification-item h3,
+.water-window h3 {
+  margin: 0 0 8px;
+  color: #166534;
+}
+
+.water-window + .water-window {
+  margin-top: 12px;
+}
+
 .card-heading {
   display: flex;
   justify-content: space-between;

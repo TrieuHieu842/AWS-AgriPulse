@@ -120,6 +120,12 @@ function App() {
   const weather = data?.weather
   const waterBalance = data?.waterBalance
   const verification = data?.verification
+  const forecastHourly = weather?.forecastHourly || []
+  const verificationLeads = verification?.leads || []
+  const waterWindows = waterBalance?.windows || {}
+  const weatherWindowList = Array.isArray(data?.weatherWindows)
+    ? data.weatherWindows
+    : data?.weatherWindows?.windows || []
 
   return (
     <main className="app-shell">
@@ -183,6 +189,49 @@ function App() {
                 <p>Độ ẩm <strong>{formatValue(weather?.humidityPercent, '%')}</strong></p>
                 <p>Gió <strong>{formatValue(weather?.windSpeedKmh, ' km/h')}</strong></p>
               </div>
+              <p>Nguồn: {weather?.source || 'Chưa có dữ liệu'} · Hiệu lực: {formatDate(weather?.validTime)}</p>
+              {weather?.status && <span className={`status status-${String(weather.status).toLowerCase()}`}>{weather.status}</span>}
+            </article>
+
+            <article className="card wide-card">
+              <h2>Dự báo theo giờ</h2>
+              {forecastHourly.length ? (
+                <div className="forecast-list">
+                  {forecastHourly.slice(0, 6).map((hour, index) => (
+                    <div className="forecast-item" key={hour.validTime || index}>
+                      <strong>{formatDate(hour.validTime)}</strong>
+                      <span>{formatValue(hour.temperatureC, ' °C')}</span>
+                      <span>Mưa: {formatValue(hour.precipitationMm, ' mm')}</span>
+                      <span>Xác suất: {formatValue(hour.rainProbabilityPct, '%')}</span>
+                      <span>Gió: {formatValue(hour.windSpeedKmh, ' km/h')}</span>
+                    </div>
+                  ))}
+                </div>
+              ) : (
+                <p>Chưa có dữ liệu dự báo theo giờ.</p>
+              )}
+              {weather?.forecastModel && <p>Mô hình: {weather.forecastModel}</p>}
+              {weather?.forecastValidFrom && (
+                <p>Khoảng dự báo: {formatDate(weather.forecastValidFrom)} – {formatDate(weather.forecastValidTo)}</p>
+              )}
+            </article>
+
+            <article className="card wide-card">
+              <h2>Khung thời tiết canh tác</h2>
+              {weatherWindowList.length ? (
+                <ul>
+                  {weatherWindowList.map((window, index) => (
+                    <li key={window.id || window.startTime || index}>
+                      {[window.startTime || window.startAt, window.endTime || window.endAt].filter(Boolean).join(' – ') || 'Khung giờ chưa xác định'}
+                      {window.message || window.condition || window.note
+                        ? ` · ${window.message || window.condition || window.note}`
+                        : ''}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p>Hiện chưa có khung thời tiết phù hợp hoặc dữ liệu chưa đủ.</p>
+              )}
             </article>
 
             <article className="card advice-card">
@@ -207,7 +256,27 @@ function App() {
 
             <article className="card">
               <h2>Cân bằng nước 7/14 ngày</h2>
-              {waterBalance ? (
+              {waterWindows['7'] || waterWindows['14'] ? (
+                <>
+                  {['7', '14'].map((period) => {
+                    const window = waterWindows[period]
+                    if (!window) return null
+                    return (
+                      <div className="water-window" key={period}>
+                        <h3>{period} ngày</h3>
+                        <p>{window.startDate || 'Chưa có ngày bắt đầu'} – {window.endDate || 'Chưa có ngày kết thúc'}</p>
+                        <p>Số ngày hợp lệ: {formatValue(window.n)}</p>
+                        <p>ET₀: {formatValue(window.ET0, ' mm')}</p>
+                        <p>Mưa: {formatValue(window.rain, ' mm')}</p>
+                        <p>Chênh lệch: {formatValue(window.difference, ' mm')}</p>
+                        <p>Độ trễ: {formatValue(window.lagDays, ' ngày')}</p>
+                        {window.note && <p>{window.note}</p>}
+                        {window.missingReason && <p>{window.missingReason}</p>}
+                      </div>
+                    )
+                  })}
+                </>
+              ) : waterBalance?.startDate || waterBalance?.endDate ? (
                 <>
                   <p>{waterBalance.startDate || 'Chưa có ngày bắt đầu'} – {waterBalance.endDate || 'Chưa có ngày kết thúc'}</p>
                   <p>Số ngày: {formatValue(waterBalance.n)}</p>
@@ -216,13 +285,30 @@ function App() {
                   <p>Chênh lệch: {formatValue(waterBalance.difference, ' mm')}</p>
                 </>
               ) : (
-                <p>Chưa đủ dữ liệu hoặc chuỗi ngày lịch liên tiếp.</p>
+                <p>Chưa đủ dữ liệu hoặc chuỗi ngày lịch liên tiếp{waterBalance?.latestReferenceDate ? ` (ngày tham chiếu ${waterBalance.latestReferenceDate})` : ''}.</p>
               )}
             </article>
 
             <article className="card wide-card">
               <h2>Đánh giá dự báo lịch sử</h2>
-              {verification ? (
+              {verificationLeads.length ? (
+                <div className="verification-grid">
+                  {verificationLeads.map((lead) => (
+                    <section className="verification-item" key={lead.leadHours || lead.model}>
+                      <h3>Lead {formatValue(lead.leadHours, ' giờ')}</h3>
+                      <p>Mô hình: {lead.model || 'Chưa có'}{lead.referenceModel ? ` · Đối chiếu: ${lead.referenceModel}` : ''}</p>
+                      <p>Số mẫu: {formatValue(lead.n)}{lead.minRequired ? ` / tối thiểu ${lead.minRequired}` : ''}</p>
+                      <p>Accuracy: {formatValue(lead.accuracy, '%')}</p>
+                      <p>Recall: {formatValue(lead.recall, '%')}</p>
+                      <p>MAE nhiệt độ: {formatValue(lead.maeTemperature, ' °C')}</p>
+                      <p>MAE mưa: {formatValue(lead.maeRain, ' mm/ngày')}</p>
+                      <p>Nguồn tham chiếu: {lead.referenceSource || 'Chưa có'}</p>
+                      <p>{lead.startDate || 'Chưa có'} – {lead.endDate || 'Chưa có'}</p>
+                      {lead.missingReason && <p>{lead.missingReason}</p>}
+                    </section>
+                  ))}
+                </div>
+              ) : verification && !Array.isArray(verification.leads) ? (
                 <>
                   <p>Mô hình: {verification.model || 'Chưa có'} · Lead: {formatValue(verification.leadHours, ' giờ')}</p>
                   <p>Số mẫu: {formatValue(verification.n)}</p>
