@@ -1,0 +1,321 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: AgriPulse v4 TV4 notifications, DEV or two-stage INT deployment.
+
+Parameters:
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues: [dev, int]
+  Phase:
+    Type: String
+    Default: base
+    AllowedValues: [base, worker]
+  EnablePolling:
+    Type: String
+    Default: 'false'
+    AllowedValues: ['true', 'false']
+  SendMode:
+    Type: String
+    Default: dry-run
+    AllowedValues: [dry-run, test, live]
+  UseFixtures:
+    Type: String
+    Default: 'false'
+    AllowedValues: ['true', 'false']
+  SourceTableName:
+    Type: String
+    Default: ''
+    AllowedPattern: '([A-Za-z0-9_.-]{3,255})?'
+  InsightsName:
+    Type: String
+    Default: ''
+    AllowedPattern: '([A-Za-z0-9_.-]{3,255})?'
+  SesFrom:
+    Type: String
+    Default: ''
+    AllowedPattern: '([^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+)?'
+  SesIdentity:
+    Type: String
+    Default: ''
+    AllowedPattern: '[A-Za-z0-9._+@-]*'
+  OpsEmail:
+    Type: String
+    Default: ''
+    AllowedPattern: '([^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+)?'
+  CreateAccountBudget:
+    Type: String
+    Default: 'false'
+    AllowedValues: ['true', 'false']
+
+Rules:
+  WorkerHasInputs:
+    RuleCondition: !Equals [!Ref Phase, worker]
+    Assertions:
+      - Assert: !Or
+          - !Equals [!Ref UseFixtures, 'true']
+          - !And
+              - !Not [!Equals [!Ref SourceTableName, '']]
+              - !Not [!Equals [!Ref InsightsName, '']]
+        AssertDescription: Worker requires the TV1 and TV2 table names or DEV fixture tables.
+  FixturesAreDevOnly:
+    RuleCondition: !Equals [!Ref UseFixtures, 'true']
+    Assertions:
+      - Assert: !Equals [!Ref Environment, dev]
+        AssertDescription: Fixture tables belong in DEV.
+  SesSenderConfigured:
+    RuleCondition: !Not [!Equals [!Ref SendMode, dry-run]]
+    Assertions:
+      - Assert: !And
+          - !Equals [!Ref Phase, worker]
+          - !Not [!Equals [!Ref SesFrom, '']]
+          - !Not [!Equals [!Ref SesIdentity, '']]
+        AssertDescription: SES sending requires worker phase, a sender address and the verified identity name.
+  TestModeUsesFixtures:
+    RuleCondition: !Equals [!Ref SendMode, test]
+    Assertions:
+      - Assert: !Equals [!Ref UseFixtures, 'true']
+        AssertDescription: Test mode requires isolated DEV fixture tables.
+  LiveModeUsesIntegrationTables:
+    RuleCondition: !Equals [!Ref SendMode, live]
+    Assertions:
+      - Assert: !Equals [!Ref Environment, int]
+        AssertDescription: Live mode belongs in INT.
+  PollingRequiresWorker:
+    RuleCondition: !Equals [!Ref EnablePolling, 'true']
+    Assertions:
+      - Assert: !Equals [!Ref Phase, worker]
+        AssertDescription: Enable polling during the worker phase.
+  BudgetNeedsRecipient:
+    RuleCondition: !Equals [!Ref CreateAccountBudget, 'true']
+    Assertions:
+      - Assert: !And
+          - !Equals [!Ref Environment, int]
+          - !Not [!Equals [!Ref OpsEmail, '']]
+        AssertDescription: Create the account budget once from INT with a recipient.
+
+Conditions:
+  WorkerPhase: !Equals [!Ref Phase, worker]
+  Polling: !Equals [!Ref EnablePolling, 'true']
+  FixtureTables: !Equals [!Ref UseFixtures, 'true']
+  SendEnabled: !Not [!Equals [!Ref SendMode, dry-run]]
+  NotifyOps: !Not [!Equals [!Ref OpsEmail, '']]
+  BudgetEnabled: !Equals [!Ref CreateAccountBudget, 'true']
+
+Resources:
+  Notifications:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: PK, AttributeType: S}
+        - {AttributeName: SK, AttributeType: S}
+      KeySchema:
+        - {AttributeName: PK, KeyType: HASH}
+        - {AttributeName: SK, KeyType: RANGE}
+      TimeToLiveSpecification: {AttributeName: ttl, Enabled: true}
+      Tags:
+        - {Key: Project, Value: AgriPulse}
+        - {Key: Owner, Value: TV4}
+        - {Key: Environment, Value: !Ref Environment}
+
+  SourceFixture:
+    Type: AWS::DynamoDB::Table
+    Condition: FixtureTables
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: PK, AttributeType: S}
+        - {AttributeName: SK, AttributeType: S}
+      KeySchema:
+        - {AttributeName: PK, KeyType: HASH}
+        - {AttributeName: SK, KeyType: RANGE}
+
+  InsightsFixture:
+    Type: AWS::DynamoDB::Table
+    Condition: FixtureTables
+    Properties:
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - {AttributeName: PK, AttributeType: S}
+        - {AttributeName: SK, AttributeType: S}
+      KeySchema:
+        - {AttributeName: PK, KeyType: HASH}
+        - {AttributeName: SK, KeyType: RANGE}
+
+  NotificationDLQ:
+    Type: AWS::SQS::Queue
+    Properties:
+      SqsManagedSseEnabled: true
+      MessageRetentionPeriod: 1209600
+
+  NotificationQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      SqsManagedSseEnabled: true
+      VisibilityTimeout: 180
+      MessageRetentionPeriod: 345600
+      RedrivePolicy:
+        deadLetterTargetArn: !GetAtt NotificationDLQ.Arn
+        maxReceiveCount: 5
+
+  WorkerLogs:
+    Type: AWS::Logs::LogGroup
+    Condition: WorkerPhase
+    Properties:
+      LogGroupName: !Sub /aws/lambda/${AWS::StackName}-worker
+      RetentionInDays: 7
+
+  NotificationWorker:
+    Type: AWS::Serverless::Function
+    Condition: WorkerPhase
+    DependsOn: WorkerLogs
+    Properties:
+      FunctionName: !Sub '${AWS::StackName}-worker'
+      CodeUri: src/
+      Handler: aws_store.lambda_handler
+      Runtime: python3.12
+      Timeout: 30
+      MemorySize: 256
+      Tags: {Project: AgriPulse, Owner: TV4, Environment: !Ref Environment}
+      Environment:
+        Variables:
+          NOTIFICATIONS_TABLE: !Ref Notifications
+          SOURCE_TABLE: !If [FixtureTables, !Ref SourceFixture, !Ref SourceTableName]
+          INSIGHTS_TABLE: !If [FixtureTables, !Ref InsightsFixture, !Ref InsightsName]
+          SES_FROM: !Ref SesFrom
+          SEND_MODE: !Ref SendMode
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:Query, dynamodb:UpdateItem]
+              Resource: !GetAtt Notifications.Arn
+            - Effect: Allow
+              Action: [dynamodb:GetItem, dynamodb:Query]
+              Resource:
+                - !If [FixtureTables, !GetAtt SourceFixture.Arn, !Sub 'arn:${AWS::Partition}:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${SourceTableName}']
+                - !If [FixtureTables, !GetAtt InsightsFixture.Arn, !Sub 'arn:${AWS::Partition}:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${InsightsName}']
+            - !If
+              - SendEnabled
+              - Effect: Allow
+                Action: ses:SendEmail
+                Resource: !Sub 'arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/${SesIdentity}'
+                Condition:
+                  StringEquals: {'ses:FromAddress': !Ref SesFrom}
+              - !Ref AWS::NoValue
+      Events:
+        Messages:
+          Type: SQS
+          Properties:
+            Queue: !GetAtt NotificationQueue.Arn
+            Enabled: !If [Polling, true, false]
+            BatchSize: 1
+            ScalingConfig: {MaximumConcurrency: 2}
+            FunctionResponseTypes: [ReportBatchItemFailures]
+
+  OpsTopic:
+    Type: AWS::SNS::Topic
+    Condition: NotifyOps
+    Properties:
+      Subscription:
+        - {Protocol: email, Endpoint: !Ref OpsEmail}
+
+  WorkerDLQAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: Notification messages are visible in the dead-letter queue.
+      Namespace: AWS/SQS
+      MetricName: ApproximateNumberOfMessagesVisible
+      Dimensions:
+        - {Name: QueueName, Value: !GetAtt NotificationDLQ.QueueName}
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: !If [NotifyOps, [!Ref OpsTopic], !Ref AWS::NoValue]
+
+  QueueAgeAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Properties:
+      AlarmDescription: The notification backlog contains a message older than five minutes.
+      Namespace: AWS/SQS
+      MetricName: ApproximateAgeOfOldestMessage
+      Dimensions:
+        - {Name: QueueName, Value: !GetAtt NotificationQueue.QueueName}
+      Statistic: Maximum
+      Period: 60
+      EvaluationPeriods: 2
+      Threshold: 300
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: !If [NotifyOps, [!Ref OpsTopic], !Ref AWS::NoValue]
+
+  WorkerErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WorkerPhase
+    Properties:
+      AlarmDescription: Lambda invocation reported an error or timeout.
+      Namespace: AWS/Lambda
+      MetricName: Errors
+      Dimensions:
+        - {Name: FunctionName, Value: !Ref NotificationWorker}
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: !If [NotifyOps, [!Ref OpsTopic], !Ref AWS::NoValue]
+
+  DeliveryErrorMetric:
+    Type: AWS::Logs::MetricFilter
+    Condition: WorkerPhase
+    Properties:
+      LogGroupName: !Ref WorkerLogs
+      FilterPattern: '%delivery_state=UNKNOWN|delivery_state=FAILED|notification_claimed_state_unresolved|notification_processing_error%'
+      MetricTransformations:
+        - MetricNamespace: AgriPulse/Notifications
+          MetricName: !Sub '${AWS::StackName}-DeliveryErrors'
+          MetricValue: '1'
+
+  DeliveryErrorAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WorkerPhase
+    Properties:
+      AlarmDescription: Delivery was rejected, ambiguous, or the worker could not finish processing.
+      Namespace: AgriPulse/Notifications
+      MetricName: !Sub '${AWS::StackName}-DeliveryErrors'
+      Statistic: Sum
+      Period: 60
+      EvaluationPeriods: 1
+      Threshold: 0
+      ComparisonOperator: GreaterThanThreshold
+      TreatMissingData: notBreaching
+      AlarmActions: !If [NotifyOps, [!Ref OpsTopic], !Ref AWS::NoValue]
+
+  AccountBudget:
+    Type: AWS::Budgets::Budget
+    Condition: BudgetEnabled
+    Properties:
+      Budget: {BudgetName: !Sub '${AWS::StackName}-lab', BudgetType: COST, TimeUnit: MONTHLY, BudgetLimit: {Amount: 10, Unit: USD}}
+      NotificationsWithSubscribers:
+        - Notification: {NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 50, ThresholdType: PERCENTAGE}
+          Subscribers: [{SubscriptionType: EMAIL, Address: !Ref OpsEmail}]
+        - Notification: {NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 80, ThresholdType: PERCENTAGE}
+          Subscribers: [{SubscriptionType: EMAIL, Address: !Ref OpsEmail}]
+        - Notification: {NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 100, ThresholdType: PERCENTAGE}
+          Subscribers: [{SubscriptionType: EMAIL, Address: !Ref OpsEmail}]
+
+Outputs:
+  QueueUrl: {Value: !Ref NotificationQueue}
+  QueueArn: {Value: !GetAtt NotificationQueue.Arn}
+  DLQUrl: {Value: !Ref NotificationDLQ}
+  DLQArn: {Value: !GetAtt NotificationDLQ.Arn}
+  NotificationsName: {Value: !Ref Notifications}
+  NotificationsArn: {Value: !GetAtt Notifications.Arn}
+  WorkerName: {Condition: WorkerPhase, Value: !Ref NotificationWorker}
+  SourceFixtureName: {Condition: FixtureTables, Value: !Ref SourceFixture}
+  InsightsFixtureName: {Condition: FixtureTables, Value: !Ref InsightsFixture}

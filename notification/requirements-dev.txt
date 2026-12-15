@@ -1,0 +1,2 @@
+moto[dynamodb,ses]==5.2.6
+cfn-lint==1.61.0
