@@ -596,6 +596,118 @@ Resources:
       ComparisonOperator: GreaterThanOrEqualToThreshold
 
       TreatMissingData: notBreaching
+  # ========================================
+  # 17. Heartbeat Metric Filters
+  # ========================================
+
+  CurrentHeartbeatFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref DataCollectorLogGroup
+      FilterPattern: '"HEARTBEAT current SUCCESS"'
+      MetricTransformations:
+        - MetricNamespace: !Sub AgriPulse/${Environment}/DataCollector
+          MetricName: CurrentHeartbeat
+          MetricValue: '1'
+
+  ForecastHeartbeatFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref DataCollectorLogGroup
+      FilterPattern: '"HEARTBEAT forecast SUCCESS"'
+      MetricTransformations:
+        - MetricNamespace: !Sub AgriPulse/${Environment}/DataCollector
+          MetricName: ForecastHeartbeat
+          MetricValue: '1'
+
+  HistoricalHeartbeatFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref DataCollectorLogGroup
+      FilterPattern: '"HEARTBEAT historical SUCCESS"'
+      MetricTransformations:
+        - MetricNamespace: !Sub AgriPulse/${Environment}/DataCollector
+          MetricName: HistoricalHeartbeat
+          MetricValue: '1'
+
+  VerificationHeartbeatFilter:
+    Type: AWS::Logs::MetricFilter
+    Properties:
+      LogGroupName: !Ref DataCollectorLogGroup
+      FilterPattern: '"HEARTBEAT verification SUCCESS"'
+      MetricTransformations:
+        - MetricNamespace: !Sub AgriPulse/${Environment}/DataCollector
+          MetricName: VerificationHeartbeat
+          MetricValue: '1'
+
+  # ========================================
+  # 18. Heartbeat Alarms
+  # ========================================
+
+  CurrentHeartbeatAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WeatherSchedulesEnabled
+    Properties:
+      AlarmName: !Sub agripulse-${Environment}-heartbeat-current
+      AlarmDescription: Missing successful current weather collection
+      Namespace: !Sub AgriPulse/${Environment}/DataCollector
+      MetricName: CurrentHeartbeat
+      Statistic: Sum
+      Period: 1800
+      EvaluationPeriods: 2
+      DatapointsToAlarm: 2
+      Threshold: 1
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: breaching
+
+  ForecastHeartbeatAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WeatherSchedulesEnabled
+    Properties:
+      AlarmName: !Sub agripulse-${Environment}-heartbeat-forecast
+      AlarmDescription: Missing successful forecast collection
+      Namespace: !Sub AgriPulse/${Environment}/DataCollector
+      MetricName: ForecastHeartbeat
+      Statistic: Sum
+      Period: 3600
+      EvaluationPeriods: 4
+      DatapointsToAlarm: 4
+      Threshold: 1
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: breaching
+
+  HistoricalHeartbeatAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WeatherSchedulesEnabled
+    Properties:
+      AlarmName: !Sub agripulse-${Environment}-heartbeat-historical
+      AlarmDescription: Missing successful historical weather collection
+      Namespace: !Sub AgriPulse/${Environment}/DataCollector
+      MetricName: HistoricalHeartbeat
+      Statistic: Sum
+      Period: 3600
+      EvaluationPeriods: 26
+      DatapointsToAlarm: 26
+      Threshold: 1
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: breaching
+
+  VerificationHeartbeatAlarm:
+    Type: AWS::CloudWatch::Alarm
+    Condition: WeatherSchedulesEnabled
+    Properties:
+      AlarmName: !Sub agripulse-${Environment}-heartbeat-verification
+      AlarmDescription: Missing successful forecast verification collection
+      Namespace: !Sub AgriPulse/${Environment}/DataCollector
+      MetricName: VerificationHeartbeat
+      Statistic: Sum
+      Period: 3600
+      EvaluationPeriods: 26
+      DatapointsToAlarm: 26
+      Threshold: 1
+      ComparisonOperator: LessThanThreshold
+      TreatMissingData: breaching
+
 
 
 # ==========================================

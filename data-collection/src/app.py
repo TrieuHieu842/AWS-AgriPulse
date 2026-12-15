@@ -21,7 +21,8 @@ from .services.dynamodb import DynamoDBService
 
 from .services.monitoring import (
     log_event,
-    emit_job_metrics
+    emit_job_metrics,
+    emit_heartbeat,
 )
 
 from .utils.schema import (
@@ -529,7 +530,7 @@ def execute_job(event, service):
         "JOB_FINISHED",
         **summary
     )
-
+    emit_heartbeat(job, summary)
     return summary
 
 
