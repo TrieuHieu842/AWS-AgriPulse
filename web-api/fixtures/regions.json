@@ -1,10 +1,59 @@
 {
   "regions": [
     {
+      "id": "dl-bmt",
+      "name": "Buôn Ma Thuột",
+      "weatherRegionId": "dl-bmt",
+      "marketRegionId": "dak-lak",
+      "enabled": true
+    },
+    {
+      "id": "dl-bh",
+      "name": "Buôn Hồ",
+      "weatherRegionId": "dl-bh",
+      "marketRegionId": "dak-lak",
+      "enabled": true
+    },
+    {
+      "id": "dn-gn",
+      "name": "Gia Nghĩa",
+      "weatherRegionId": "dn-gn",
+      "marketRegionId": "dak-nong",
+      "enabled": true
+    },
+    {
+      "id": "ld-dl",
+      "name": "Di Linh",
+      "weatherRegionId": "ld-dl",
+      "marketRegionId": "lam-dong",
+      "enabled": true
+    },
+    {
+      "id": "gl-pl",
+      "name": "Pleiku",
+      "weatherRegionId": "gl-pl",
+      "marketRegionId": "gia-lai",
+      "enabled": true
+    },
+    {
       "id": "dak-lak",
       "name": "Đắk Lắk",
       "weatherRegionId": "dl-bmt",
       "marketRegionId": "dak-lak",
+      "enabled": true
+    },
+    {
+      "id": "dak-nong",
+      "name": "Đắk Nông",
+      "weatherRegionId": "dn-gn",
+      "marketRegionId": "dak-nong",
+      "enabled": true
+    },
+    {
+      "id": "lam-dong",
+      "name": "Lâm Đồng",
+      "weatherRegionId": "ld-dl",
+      "marketRegionId": "lam-dong",
       "enabled": true
     },
     {

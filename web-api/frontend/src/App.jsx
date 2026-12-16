@@ -1,10 +1,28 @@
 import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 
-const REGIONS = [
-  { id: 'dak-lak', name: 'Đắk Lắk' },
-  { id: 'gia-lai', name: 'Gia Lai' },
+const REGION_GROUPS = [
+  {
+    province: 'Đắk Lắk',
+    regions: [
+      { id: 'dl-bmt', name: 'Buôn Ma Thuột' },
+      { id: 'dl-bh', name: 'Buôn Hồ' },
+    ],
+  },
+  { province: 'Đắk Nông', regions: [{ id: 'dn-gn', name: 'Gia Nghĩa' }] },
+  { province: 'Lâm Đồng', regions: [{ id: 'ld-dl', name: 'Di Linh' }] },
+  { province: 'Gia Lai', regions: [{ id: 'gl-pl', name: 'Pleiku' }] },
 ]
+const REGIONS = REGION_GROUPS.flatMap(({ province, regions }) =>
+  regions.map((region) => ({ ...region, province })),
+)
+const FIXTURE_REGION_IDS = {
+  'dl-bmt': 'dak-lak',
+  'dl-bh': 'dak-lak',
+  'dn-gn': 'dak-lak',
+  'ld-dl': 'dak-lak',
+  'gl-pl': 'gia-lai',
+}
 
 function formatValue(value, suffix = '') {
   if (value === null || value === undefined || Number.isNaN(value)) {
@@ -41,17 +59,18 @@ function readRainConfirmation(regionId) {
 }
 
 function App() {
-  const [regionId, setRegionId] = useState('dak-lak')
+  const [regionId, setRegionId] = useState('dl-bmt')
   const [data, setData] = useState(null)
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [offline, setOffline] = useState(!navigator.onLine)
-  const [rainConfirmed, setRainConfirmed] = useState(() => readRainConfirmation('dak-lak'))
+  const [rainConfirmed, setRainConfirmed] = useState(() => readRainConfirmation('dl-bmt'))
 
-  const regionName = useMemo(
-    () => REGIONS.find((region) => region.id === regionId)?.name || regionId,
+  const selectedRegion = useMemo(
+    () => REGIONS.find((region) => region.id === regionId),
     [regionId],
   )
+  const regionName = selectedRegion?.name || regionId
 
   useEffect(() => {
     const load = async () => {
@@ -61,12 +80,13 @@ function App() {
         const apiUrl = import.meta.env.VITE_API_URL?.replace(/\/$/, '')
         const url = apiUrl
           ? `${apiUrl}/regions/${regionId}/briefing`
-          : `/fixtures/regions/${regionId}/briefing.json`
+          : `/fixtures/regions/${FIXTURE_REGION_IDS[regionId]}/briefing.json`
         const response = await fetch(url, { cache: 'no-store' })
         if (!response.ok) {
           throw new Error(`Dữ liệu khu vực không sẵn sàng (${response.status})`)
         }
-        setData(await response.json())
+        const responseData = await response.json()
+        setData(apiUrl ? responseData : { ...responseData, regionId })
       } catch (requestError) {
         setError(requestError.message)
       } finally {
@@ -135,7 +155,7 @@ function App() {
           <h1>Theo dõi canh tác</h1>
         </div>
         <label className="region-picker">
-          Khu vực
+          Điểm thời tiết
           <select
             value={regionId}
             onChange={(event) => {
@@ -145,8 +165,12 @@ function App() {
               setRainConfirmed(readRainConfirmation(nextRegionId))
             }}
           >
-            {REGIONS.map((region) => (
-              <option key={region.id} value={region.id}>{region.name}</option>
+            {REGION_GROUPS.map((group) => (
+              <optgroup key={group.province} label={group.province}>
+                {group.regions.map((region) => (
+                  <option key={region.id} value={region.id}>{region.name}</option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </label>
@@ -164,6 +188,7 @@ function App() {
             <span className={`status status-${String(data.status).toLowerCase()}`}>
               {data.status || 'UNKNOWN'}
             </span>
+            <span>{selectedRegion?.name} · {selectedRegion?.province}</span>
             <span>Cập nhật: {formatDate(data.generatedAt)}</span>
             <span>Hết hạn: {formatDate(data.expiresAt)}</span>
             {data.isFixture && <span className="fixture-tag">Dữ liệu mẫu</span>}

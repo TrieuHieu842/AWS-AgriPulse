@@ -34,6 +34,24 @@ class DynamoDBRepositoryTest(unittest.TestCase):
                 "weatherRegionId": "gl-pl",
                 "marketRegionId": "gia-lai",
             },
+            ("REGIONS", "REGION#dl-bh"): {
+                "PK": "REGIONS",
+                "SK": "REGION#dl-bh",
+                "weatherRegionId": "dl-bh",
+                "marketRegionId": "dak-lak",
+            },
+            ("REGIONS", "REGION#dn-gn"): {
+                "PK": "REGIONS",
+                "SK": "REGION#dn-gn",
+                "weatherRegionId": "dn-gn",
+                "marketRegionId": "dak-nong",
+            },
+            ("REGIONS", "REGION#ld-dl"): {
+                "PK": "REGIONS",
+                "SK": "REGION#ld-dl",
+                "weatherRegionId": "ld-dl",
+                "marketRegionId": "lam-dong",
+            },
         })
         self.repository.insights_table = FakeTable({
             ("REGION#dl-bmt", "BRIEFING#LATEST"): {
@@ -146,6 +164,21 @@ class DynamoDBRepositoryTest(unittest.TestCase):
             self.repository.configuration_table.requested_keys,
             [{"PK": "REGIONS", "SK": "REGION#dl-bmt"}],
         )
+
+    def test_all_five_weather_stations_use_station_partition_keys(self):
+        expected = {
+            "dl-bmt": ("REGION#dl-bmt", "dak-lak"),
+            "dl-bh": ("REGION#dl-bh", "dak-lak"),
+            "dn-gn": ("REGION#dn-gn", "dak-nong"),
+            "ld-dl": ("REGION#ld-dl", "lam-dong"),
+            "gl-pl": ("REGION#gl-pl", "gia-lai"),
+        }
+
+        for region_id, (sk, market_region_id) in expected.items():
+            with self.subTest(region_id=region_id):
+                region = self.repository.get_region(region_id)
+                self.assertEqual(region["SK"], sk)
+                self.assertEqual(region["marketRegionId"], market_region_id)
 
     def test_unknown_region_returns_none(self):
         self.assertIsNone(self.repository.get_region("unknown"))

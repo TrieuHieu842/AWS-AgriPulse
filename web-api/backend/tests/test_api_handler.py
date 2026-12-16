@@ -21,6 +21,15 @@ class ApiHandlerTest(unittest.TestCase):
         self.assertEqual(result["statusCode"], 200)
         self.assertIn("Cache-Control", result["headers"])
 
+    def test_all_five_weather_stations_are_available_in_fixture_mode(self):
+        for region_id in ("dl-bmt", "dl-bh", "dn-gn", "ld-dl", "gl-pl"):
+            with self.subTest(region_id=region_id):
+                result = lambda_handler(
+                    event(f"/regions/{region_id}/briefing"),
+                    None,
+                )
+                self.assertEqual(result["statusCode"], 200)
+
     def test_invalid_region(self):
         result = lambda_handler(event("/regions/unknown/briefing"), None)
         self.assertEqual(result["statusCode"], 404)

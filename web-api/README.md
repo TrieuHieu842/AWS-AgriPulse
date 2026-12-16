@@ -48,20 +48,24 @@ Dat bien moi truong Vite `VITE_API_URL` truoc build khi frontend goi API ngoai f
 
 Tat ca response phai co `Cache-Control: no-store`.
 
-INT adapter maps the public market-region IDs to the representative weather
-stations configured for the web app:
+The web exposes all five configured weather stations, grouped under four
+provinces:
 
-| API region ID | Configuration `weatherRegionId` | `marketRegionId` |
+| API region ID | Display name | `marketRegionId` |
 |---|---|---|
-| `dak-lak` | `dl-bmt` | `dak-lak` |
-| `gia-lai` | `gl-pl` | `gia-lai` |
+| `dl-bmt` | Buôn Ma Thuột (Đắk Lắk) | `dak-lak` |
+| `dl-bh` | Buôn Hồ (Đắk Lắk) | `dak-lak` |
+| `dn-gn` | Gia Nghĩa (Đắk Nông) | `dak-nong` |
+| `ld-dl` | Di Linh (Lâm Đồng) | `lam-dong` |
+| `gl-pl` | Pleiku (Gia Lai) | `gia-lai` |
 
 `Configuration` is read by key `REGIONS / REGION#<weatherRegionId>`, and
 `RegionalInsights` by `REGION#<weatherRegionId> / BRIEFING#LATEST`. The
 DynamoDB repository normalizes the TV2 nested price, weather, verification,
-advice and water-balance fields into the public API shape. If the selected
-representative station changes or another public region is added, update
-`REGION_WEATHER_IDS` in the repository and the frontend region selector together.
+advice and water-balance fields into the public API shape. Legacy API region
+IDs (`dak-lak`, `dak-nong`, `lam-dong`, `gia-lai`) remain mapped to one
+representative station for compatibility. Add new stations in
+`REGION_DEFINITIONS`, the frontend selector and fixture region metadata together.
 
 ## Deploy DEV
 

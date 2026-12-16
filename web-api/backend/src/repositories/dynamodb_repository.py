@@ -1,9 +1,16 @@
 import os
 
 
-REGION_WEATHER_IDS = {
-    "dak-lak": "dl-bmt",
-    "gia-lai": "gl-pl",
+REGION_DEFINITIONS = {
+    "dl-bmt": {"weatherRegionId": "dl-bmt", "marketRegionId": "dak-lak"},
+    "dl-bh": {"weatherRegionId": "dl-bh", "marketRegionId": "dak-lak"},
+    "dn-gn": {"weatherRegionId": "dn-gn", "marketRegionId": "dak-nong"},
+    "ld-dl": {"weatherRegionId": "ld-dl", "marketRegionId": "lam-dong"},
+    "gl-pl": {"weatherRegionId": "gl-pl", "marketRegionId": "gia-lai"},
+    "dak-lak": {"weatherRegionId": "dl-bmt", "marketRegionId": "dak-lak"},
+    "dak-nong": {"weatherRegionId": "dn-gn", "marketRegionId": "dak-nong"},
+    "lam-dong": {"weatherRegionId": "ld-dl", "marketRegionId": "lam-dong"},
+    "gia-lai": {"weatherRegionId": "gl-pl", "marketRegionId": "gia-lai"},
 }
 
 
@@ -201,20 +208,21 @@ class DynamoDBRepository:
         self.insights_table = self.resource.Table(insights_table_name)
 
     def get_region(self, region_id):
-        weather_region_id = REGION_WEATHER_IDS.get(region_id)
-        if not weather_region_id:
+        definition = REGION_DEFINITIONS.get(region_id)
+        if not definition:
             return None
 
         response = self.configuration_table.get_item(
             Key={
                 "PK": "REGIONS",
-                "SK": f"REGION#{weather_region_id}",
+                "SK": f"REGION#{definition['weatherRegionId']}",
             }
         )
         item = response.get("Item")
         if (
             not item
-            or item.get("marketRegionId") != region_id
+            or item.get("weatherRegionId") != definition["weatherRegionId"]
+            or item.get("marketRegionId") != definition["marketRegionId"]
             or item.get("enabled") is False
         ):
             return None
@@ -224,18 +232,22 @@ class DynamoDBRepository:
         if data_type not in ("briefing", "price", "weather"):
             return None
 
-        weather_region_id = REGION_WEATHER_IDS.get(region_id)
-        if not weather_region_id:
+        definition = REGION_DEFINITIONS.get(region_id)
+        if not definition:
             return None
 
         response = self.insights_table.get_item(
             Key={
-                "PK": f"REGION#{weather_region_id}",
+                "PK": f"REGION#{definition['weatherRegionId']}",
                 "SK": "BRIEFING#LATEST",
             }
         )
         item = response.get("Item")
-        if not item:
+        if (
+            not item
+            or item.get("weatherRegionId") != definition["weatherRegionId"]
+            or item.get("marketRegionId") != definition["marketRegionId"]
+        ):
             return None
 
         return normalize_insight(item, region_id)
