@@ -1,0 +1,22 @@
+Environment,Service,Input,Unit,Quantity,Source_or_owner
+INT,EventBridge Scheduler,Invocations,per 30 days,4770,AgriPulse proposal v4
+INT,Lambda DataCollector,Requests,per 30 days,1860,TV1 verify actual CW metrics
+INT,Lambda DataCollector,Compute,GB-s per 30 days,4650,TV1 verify actual memory and duration
+INT,Lambda AnalysisEngine,Requests,per 30 days,12390,TV2 includes assumed 9480 stream invocations
+INT,Lambda AnalysisEngine,Compute,GB-s per 30 days,18585,TV2 verify batch and retries
+INT,Lambda BackendApi,Requests,per 30 days,50000,TV3 workload scenario
+INT,Lambda BackendApi,Compute,GB-s per 30 days,1875,TV3 verify memory and duration
+INT,Lambda NotificationWorker,Requests,per 30 days,1500,TV4 workload scenario
+INT,Lambda NotificationWorker,Compute,GB-s per 30 days,375,TV4 scenario at 256 MB and 1 second; update for recipient fan-out and pacing
+INT,API Gateway,HTTP API requests,per 30 days,50000,TV3 workload scenario
+INT,SES,Outgoing messages,per 30 days,1000,TV4 model input only; not measured throughput
+INT,SQS,Send + Receive + Delete + empty polls + DLQ,per 30 days,,TV4 measure CloudWatch and account usage
+INT,DynamoDB SourceData,Reads + writes + storage + stream reads,per 30 days,,TV1 send usage and payload size
+INT,DynamoDB Configuration + RegionalInsights,Reads + writes + GSI + storage + transactions,per 30 days,,TV2 send usage and payload size
+INT,DynamoDB Notifications,Reads + writes + storage,per 30 days,,TV4 measure recipient fan-out and conditional writes
+INT,S3,Storage + requests + transfer,per 30 days,,TV3 app and shared SAM artifact owner
+INT,CloudFront,Requests + transfer + regional distribution,per 30 days,,TV3 send workload and asset sizes
+INT,CloudWatch,Log ingest + retention + metrics + alarms,per 30 days,,TV1–TV4 send metrics and log volume
+INT,SNS,Operations alarm notifications,per 30 days,,TV4 only if alarm email enabled
+DEV,All four stacks,Measured DEV use separate from INT,per lab 15 days,,TV1–TV4 include fixtures queues requests logs and support resources
+Both,AWS Budgets,Account-wide cost alert in USD,per month,10,Alert threshold; not a price estimate
