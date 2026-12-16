@@ -208,10 +208,15 @@ class Worker:
         item = self.store.insight(region)
         if not item or item.get("version") != event["insightVersion"] or item.get("isFixture") is not event["isFixture"]:
             return None
-        if item.get("status") != "FRESH":
-            return None
         try:
             deadline = min(deadline, timestamp(item.get("expiresAt")))
+            status = item.get("status")
+            if status != "FRESH":
+                if (event["type"] != "CORRECTION" or status not in ("CONFLICT", "UNAVAILABLE")
+                        or payload.get("status", status) != status or self.clock() >= deadline):
+                    return None
+                warning = self.degraded_correction_text(event, now)
+                return (deadline, warning) if warning and self.clock() < deadline else None
             weather = item.get("weather")
             point = item.get("weatherRegionId") or (weather.get("weatherRegionId") if isinstance(weather, dict) else None)
             if item.get("weatherFreshUntil") is not None:
@@ -228,6 +233,26 @@ class Worker:
         field = "summary" if event["type"] == "DIGEST" else "message"
         text = payload[field].strip() if field in payload else briefing_text(item)
         return (deadline, text) if text and self.clock() < deadline else None
+
+    def degraded_correction_text(self, event, now):
+        message = event["payload"].get("message")
+        region = event["regionId"]
+        today = now.astimezone(VN).date().isoformat()
+        digest_id = f"{region}:DIGEST:{today}"
+        if not message or event["supersedesEventId"] != digest_id:
+            return None
+        original = self.store.outbox_event(region, digest_id)
+        if (not original or original.get("type") != "DIGEST" or original.get("eventId") != digest_id
+                or original.get("regionId") != region or original.get("outboxStatus") != "QUEUED"
+                or original.get("isFixture") is not event["isFixture"]):
+            return None
+        payload = original.get("payload")
+        version = original.get("insightVersion")
+        if (not isinstance(payload, dict) or payload.get("status") != "FRESH" or payload.get("vnDate") != today
+                or type(version) not in (int, Decimal) or not 0 < version < event["insightVersion"]):
+            return None
+        # The warning withdraws advice, so it must also work when weather data is unavailable.
+        return message.strip()
 
     def weather_deadline(self, point, fixture):
         deadlines = []

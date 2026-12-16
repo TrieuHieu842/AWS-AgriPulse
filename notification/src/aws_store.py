@@ -33,6 +33,12 @@ class AwsStore:
         return self.insights.get_item(Key={"PK": f"REGION#{region}", "SK": "BRIEFING#LATEST"},
                                       ConsistentRead=True).get("Item")
 
+    def outbox_event(self, region, event_id):
+        if self.insights is None:
+            return None
+        return self.insights.get_item(Key={"PK": f"REGION#{region}", "SK": f"ALERT#{event_id}"},
+                                      ConsistentRead=True).get("Item")
+
     def health(self, point, data_type):
         if self.source is None:
             return None

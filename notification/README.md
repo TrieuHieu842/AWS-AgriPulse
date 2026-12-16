@@ -74,6 +74,8 @@ Sau khi đối chiếu schema, cập nhật **chính stack** `agripulse-int-noti
 
 ## Lỗi gửi, DLQ và vận hành
 
+Worker có thể gửi đính chính khi bản tin mới chuyển sang `CONFLICT` hoặc `UNAVAILABLE`. Sự kiện phải còn hạn, khớp phiên bản mới nhất và có `payload.message` từ TV2. Bản tin gốc được xác minh trong outbox cùng vùng và cùng ngày Việt Nam, với trạng thái `QUEUED` và `payload.status=FRESH`. Email dùng nội dung cảnh báo để thu hồi khuyến nghị trước đó, kể cả khi dữ liệu thời tiết hiện không đủ mới.
+
 - SQS batch 1, concurrency tối đa 2, timeout worker 30 giây và visibility 180 giây. Message có thể giao lại. Dòng `EVENT#<eventId>/DELIVERY#<subscriptionId>` có điều kiện ghi và TTL 30 ngày sau khi event hết hạn.
 - Lỗi SES xác định chắc chắn chưa được chấp nhận do throttle chuyển `RETRYABLE`, yêu cầu SQS giao lại. Lỗi từ chối dứt khoát chuyển `FAILED`. Timeout hoặc phản hồi không rõ chuyển `UNKNOWN`. SDK chỉ gọi SES một lần trong một lượt thử. Giới hạn giữa các worker của cùng stack được thực thi bằng DynamoDB; khi DEV/INT cùng tài khoản, chỉ chạy một chế độ gửi tại một thời điểm hoặc phối hợp lưu lượng theo quota tài khoản.
 - `SENDING` treo sau timeout cần đối soát thủ công. Dừng polling nếu cần, đối chiếu bản ghi và minh chứng SES của ca thử. Khi chắc worker cũ đã kết thúc, cập nhật **có điều kiện** `status = SENDING AND updatedAt = giá trị đã đọc`, đánh dấu `UNKNOWN`, giữ dòng để chặn gửi lại. Không đổi `SENDING` hay `UNKNOWN` về `RETRYABLE`.
