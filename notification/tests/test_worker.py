@@ -24,6 +24,7 @@ def event(kind="PRICE_CHANGE", **changes):
 class Store:
     def __init__(self):
         self.deliveries = {}
+        self.outbox = {}
         self.recipients = [{"SK": "SUB#one", "email": "one@example.com", "active": True,
                             "consent": True, "priceSeriesId": "robusta",
                             "priceThresholdVndPerKg": 100_000, "priceDirection": "ABOVE"}]
@@ -40,6 +41,9 @@ class Store:
 
     def insight(self, region):
         return self.latest_insight
+
+    def outbox_event(self, region, event_id):
+        return self.outbox.get((region, event_id))
 
     def price_pair(self, market, series, fixture):
         return self.latest_pair
@@ -77,6 +81,71 @@ class WorkerTests(unittest.TestCase):
             raise SendError(error)
         self.sent.append((email, subject, body))
         return "ses-id"
+
+    def set_degraded_briefing(self, status):
+        region = "dl-bmt"
+        digest_id = f"{region}:DIGEST:2026-12-06"
+        original = {"type": "DIGEST", "eventId": digest_id, "regionId": region,
+                    "outboxStatus": "QUEUED", "isFixture": False, "insightVersion": 1,
+                    "payload": {"vnDate": "2026-12-06", "status": "FRESH"}}
+        self.store.outbox[region, digest_id] = original
+        self.store.latest_insight.update(status=status, weatherFreshUntil="2026-12-06T02:00:00Z",
+                                         weatherRegionId=region)
+        self.store.health = lambda *args: None
+        return original
+
+    def test_degraded_correction_withdraws_previously_published_fresh_digest(self):
+        for status in ("CONFLICT", "UNAVAILABLE"):
+            with self.subTest(status=status):
+                original = self.set_degraded_briefing(status)
+                message = f"{status}. Tạm dừng áp dụng khung giờ phơi/phun."
+                batch = event("CORRECTION", eventId=f"correction-{status}", regionId=original["regionId"],
+                              supersedesEventId=original["eventId"], payload={"status": status, "message": message})
+                sent_before = len(self.sent)
+                self.assertEqual(self.worker.handle(batch), {"batchItemFailures": []})
+                self.worker.handle(batch)
+                self.assertEqual(len(self.sent), sent_before + 1)
+                self.assertIn(message, self.sent[-1][2])
+                self.assertIn(original["eventId"], self.sent[-1][2])
+
+    def test_degraded_correction_requires_same_day_queued_fresh_digest_and_message(self):
+        for test_case in ("missing", "pending", "old-day", "not-fresh", "same-version", "fixture",
+                          "another-region", "missing-message", "wrong-status", "expired", "superseded"):
+            with self.subTest(test_case=test_case):
+                original = self.set_degraded_briefing("UNAVAILABLE")
+                key = (original["regionId"], original["eventId"])
+                payload = {"message": "Tạm dừng áp dụng khung giờ phun."}
+                options = {"regionId": key[0], "supersedesEventId": key[1], "payload": payload}
+                if test_case == "missing":
+                    self.store.outbox.pop(key)
+                elif test_case == "pending":
+                    original["outboxStatus"] = "PENDING"
+                elif test_case == "old-day":
+                    options["supersedesEventId"] = "dl-bmt:DIGEST:2026-12-05"
+                    self.store.outbox[key[0], options["supersedesEventId"]] = original
+                elif test_case == "not-fresh":
+                    original["payload"]["status"] = "CONFLICT"
+                elif test_case == "same-version":
+                    original["insightVersion"] = 2
+                elif test_case == "fixture":
+                    original["isFixture"] = True
+                elif test_case == "another-region":
+                    original["regionId"] = "dl-bh"
+                elif test_case == "missing-message":
+                    payload.clear()
+                elif test_case == "wrong-status":
+                    payload["status"] = "CONFLICT"
+                elif test_case == "expired":
+                    options["expiresAt"] = "2026-12-06T03:00:00Z"
+                else:
+                    self.store.latest_insight["version"] = 3
+                self.worker.handle(event("CORRECTION", **options))
+                self.assertEqual(self.sent, [])
+
+    def test_digest_still_requires_fresh_data(self):
+        self.set_degraded_briefing("CONFLICT")
+        self.worker.handle(event("DIGEST", payload={"summary": "Khung giờ phơi"}))
+        self.assertEqual(self.sent, [])
 
     def test_up_crossing_accepts_equality_and_suppresses_duplicate(self):
         self.worker.handle(event())
