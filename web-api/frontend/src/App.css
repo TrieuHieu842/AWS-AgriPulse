@@ -143,7 +143,8 @@
 }
 
 .forecast-list,
-.verification-grid {
+.verification-grid,
+.weather-window-list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 10px;
@@ -151,7 +152,8 @@
 
 .forecast-item,
 .verification-item,
-.water-window {
+.water-window,
+.weather-window-item {
   border: 1px solid #e5e7eb;
   border-radius: 10px;
   background: #f9fafb;
@@ -173,6 +175,23 @@
 
 .water-window + .water-window {
   margin-top: 12px;
+}
+
+.weather-window-item {
+  border-left: 4px solid #16a34a;
+}
+
+.weather-window-time {
+  margin: 0 0 6px !important;
+  color: #166534 !important;
+  font-weight: 800;
+}
+
+.weather-window-note {
+  margin: 0 !important;
+  color: #4b5563 !important;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .card-heading {

@@ -244,16 +244,20 @@ function App() {
             <article className="card wide-card">
               <h2>Khung thời tiết canh tác</h2>
               {weatherWindowList.length ? (
-                <ul>
+                <div className="weather-window-list">
                   {weatherWindowList.map((window, index) => (
-                    <li key={window.id || window.startTime || index}>
-                      {[window.startTime || window.startAt, window.endTime || window.endAt].filter(Boolean).join(' – ') || 'Khung giờ chưa xác định'}
-                      {window.message || window.condition || window.note
-                        ? ` · ${window.message || window.condition || window.note}`
-                        : ''}
-                    </li>
+                    <article className="weather-window-item" key={window.id || window.startTime || index}>
+                      <p className="weather-window-time">
+                        {window.startTime || window.startAt ? formatDate(window.startTime || window.startAt) : 'Chưa rõ giờ bắt đầu'}
+                        {' – '}
+                        {window.endTime || window.endAt ? formatDate(window.endTime || window.endAt) : 'Chưa rõ giờ kết thúc'}
+                      </p>
+                      {(window.message || window.condition || window.note) && (
+                        <p className="weather-window-note">{window.message || window.condition || window.note}</p>
+                      )}
+                    </article>
                   ))}
-                </ul>
+                </div>
               ) : (
                 <p>Hiện chưa có khung thời tiết phù hợp hoặc dữ liệu chưa đủ.</p>
               )}

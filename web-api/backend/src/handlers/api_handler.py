@@ -3,6 +3,7 @@ import os
 
 from src.repositories.fixture_repository import FixtureRepository
 from src.repositories.dynamodb_repository import DynamoDBRepository
+from src.services.forecast import select_upcoming_forecast
 from src.services.freshness import apply_freshness
 from src.utils.response import response
 
@@ -46,6 +47,16 @@ def _public_briefing(region_id, data):
     return apply_freshness(public)
 
 
+def _with_upcoming_forecast(data):
+    result = dict(data)
+    weather = dict(result.get("weather") or {})
+    weather["forecastHourly"] = select_upcoming_forecast(
+        weather.get("forecastHourly")
+    )
+    result["weather"] = weather
+    return result
+
+
 def lambda_handler(event, context):
     method = event.get("requestContext", {}).get(
         "http", {}
@@ -86,7 +97,7 @@ def lambda_handler(event, context):
         public_data = _public_briefing(region_id, data)
         if public_data is None:
             return response(503, {"message": "No usable data available"})
-        return response(200, public_data)
+        return response(200, _with_upcoming_forecast(public_data))
 
     briefing = _public_briefing(region_id, data)
     if briefing is None:
@@ -108,7 +119,7 @@ def lambda_handler(event, context):
         "status": briefing["status"],
         "modelFreshness": briefing["modelFreshness"],
         "freshnessDetail": briefing["freshnessDetail"],
-        "weather": briefing["weather"],
+        "weather": _with_upcoming_forecast(briefing)["weather"],
         "weatherWindows": briefing["weatherWindows"],
         "verification": briefing["verification"],
         "waterBalance": briefing["waterBalance"]
