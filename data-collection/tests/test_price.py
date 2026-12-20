@@ -62,6 +62,10 @@ def price_row():
     "value, expected",
     [
         ("72.800", 72800),
+        ("72.300đ", 72300),
+        ("72.500 đ", 72500),
+        ("71.800\u00a0₫", 71800),
+        (" 72300₫ ", 72300),
         ("73.000", 73000),
         ("72800", 72800),
         (72800, 72800)
@@ -79,6 +83,13 @@ def test_valid_price(value, expected):
         "abc",
         "72.80",
         "72,800",
+        "72.30đ",
+        "72.300đđ",
+        "72đ300",
+        "đ72.300",
+        "72.300đ/kg",
+        "0₫",
+        "đ",
         0,
         -1,
         True,
@@ -178,6 +189,15 @@ def test_parse_html():
     assert records[0]["isFixture"] is False
     assert records[0]["source"] == "chocaphe.vn"
     assert records[0]["collectionMethod"] == "WEB_SCRAPING"
+
+
+def test_currency_suffix_does_not_change_html_price_or_snapshot():
+    html = HTML_SAMPLE.replace("72.800", "72.800đ").replace("73.300", "73.300&nbsp;₫")
+    original = parse_chocaphe(HTML_SAMPLE, "dak-lak")
+    parsed = parse_chocaphe(html, "dak-lak")
+
+    assert [row["priceVndPerKg"] for row in parsed] == [72800, 73300]
+    assert [row["snapshotId"] for row in parsed] == [row["snapshotId"] for row in original]
 
 
 def test_sorted_dates():

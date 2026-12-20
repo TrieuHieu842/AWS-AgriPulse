@@ -102,6 +102,9 @@ def parse_price_value(value):
 
     elif isinstance(value, str):
         value = value.strip()
+        # Chocaphe may append a single dong symbol, with or without a space.
+        if value.endswith(("đ", "₫")):
+            value = value[:-1].rstrip()
 
         if not re.fullmatch(
             r"(?:[0-9]+|[0-9]{1,3}(?:\.[0-9]{3})+)",
