@@ -1,0 +1,17 @@
+<svg viewBox="0 0 640 650" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c6e0c9"/><stop offset=".7" stop-color="#ffdfa7"/></linearGradient>
+<g id="tree"><path d="M-1 0l-2-45h6L1 0" fill="#243e36"/><path d="M0-68Q-28-23 0-20Q25-20 0-68" fill="#19584b"/></g>
+<path id="leaf" d="M0 0 Q16-70 112-42Q69 9 0 0" fill="#23674f" stroke="#103d32" stroke-width="2"/>
+<g id="bean"><ellipse rx="13" ry="17" fill="#ed754a"/><ellipse cx="-5" cy="-6" rx="3" ry="5" fill="#ffb276"/></g></defs>
+<path fill="url(#sky)" d="M0 0h640v650H0z"/><circle cx="445" cy="190" r="85" fill="#fff4c5"/>
+<path fill="#98b59a" d="M0 237L85 178L232 302L328 228L390 260L526 175L640 257V650H0"/>
+<path fill="#709982" d="M0 347Q90 256 251 330T640 234V650H0"/>
+<path fill="#3c7962" d="M0 272Q172 303 343 390T640 370V650H0"/>
+<path fill="#8bb263" d="M0 492Q365 291 640 312V650H0"/>
+<g fill="none" stroke="#518754" stroke-width="13"><path d="M-20 546Q275 348 640 324M0 588Q322 357 640 347M2 666Q389 371 640 369M156 663Q427 397 640 397M304 661Q494 430 640 432M436 661Q547 474 640 474"/></g>
+<g transform="translate(389 333)"><use href="#tree"/><use href="#tree" transform="translate(29 -4) scale(.7)"/><use href="#tree" transform="translate(-216 63) scale(1.4)"/></g>
+<path d="M0 330Q190 487 429 488T640 546V650H0" fill="#174c3f"/>
+<path d="M0 473Q367 488 640 647V650H0" fill="#0b382f"/>
+<g transform="translate(-20 627) rotate(-28)"><path d="M0 0Q149-51 414 0" fill="none" stroke="#b2c982" stroke-width="7"/>
+<use href="#leaf" transform="translate(85 -16) rotate(-55) scale(1.5)"/><use href="#leaf" transform="translate(147 -18) rotate(59) scale(1.8)"/><use href="#leaf" transform="translate(196 -22) rotate(-39) scale(1.4)"/><use href="#leaf" transform="translate(300 -15) rotate(50) scale(1.35)"/><use href="#leaf" transform="translate(360 -6) scale(1.5)"/>
+<use href="#bean" x="121" y="-22"/><use href="#bean" x="145" y="-34"/><use href="#bean" x="144" y="-5"/><use href="#bean" x="273" y="-18"/><use href="#bean" x="295" y="-34"/><use href="#bean" x="301" y="-6"/><use href="#bean" x="323" y="-20"/></g></svg>

@@ -65,6 +65,8 @@ def parse(body):
         raise ValueError("invalid event envelope")
     identifier(event["eventId"])
     identifier(event["regionId"])
+    if "targetSubscriptionId" in event:
+        identifier(event["targetSubscriptionId"])
     timestamp(event["expiresAt"])
     payload = event["payload"]
     if event["type"] == "PRICE_CHANGE":
@@ -291,7 +293,12 @@ class Worker:
             LOG.info("notification_stale kind=%s", event["type"])
             return False
         retry = False
-        for selection in self.store.subscriptions(event["regionId"]):
+        if "targetSubscriptionId" in event:
+            target = self.store.subscription(event["regionId"], "SUB#" + event["targetSubscriptionId"])
+            selections = [target] if target else []
+        else:
+            selections = self.store.subscriptions(event["regionId"])
+        for selection in selections:
             if not recipient_matches(event, selection, test_mode):
                 continue
             if self.mode == "dry-run":

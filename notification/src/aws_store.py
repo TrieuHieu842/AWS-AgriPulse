@@ -1,3 +1,4 @@
+import logging
 import os
 from datetime import date, datetime, timezone
 from uuid import uuid4
@@ -134,6 +135,17 @@ class SesSender:
         except ClientError as exc:
             code = exc.response["Error"]["Code"]
             status = exc.response.get("ResponseMetadata", {}).get("HTTPStatusCode", 0)
+            # Keep raw SES messages out of CloudWatch: they can contain email addresses.
+            detail = exc.response["Error"].get("Message", "").lower()
+            target = "other"
+            for kind, address in (("sender", self.sender), ("recipient", recipient)):
+                if address and "identity/" + address.lower() in detail:
+                    target = kind
+                    break
+            logging.getLogger(__name__).error(
+                "ses_send_error code=%s http=%s resource=%s request_id=%s",
+                code, status, target, exc.response.get("ResponseMetadata", {}).get("RequestId", "-"),
+            )
             if code in {"Throttling", "ThrottlingException", "TooManyRequestsException"} or status == 429:
                 raise SendError("RETRYABLE") from exc
             if 400 <= status < 500 and status != 408:

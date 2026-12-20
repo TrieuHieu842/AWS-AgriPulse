@@ -99,6 +99,7 @@ Conditions:
   Polling: !Equals [!Ref EnablePolling, 'true']
   FixtureTables: !Equals [!Ref UseFixtures, 'true']
   SendEnabled: !Not [!Equals [!Ref SendMode, dry-run]]
+  GrantSandboxRecipients: !Equals [!Ref SendMode, live]
   NotifyOps: !Not [!Equals [!Ref OpsEmail, '']]
   BudgetEnabled: !Equals [!Ref CreateAccountBudget, 'true']
 
@@ -203,6 +204,17 @@ Resources:
                 Resource: !Sub 'arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/${SesIdentity}'
                 Condition:
                   StringEquals: {'ses:FromAddress': !Ref SesFrom}
+              - !Ref AWS::NoValue
+            # Sandbox recipient authorization can omit the sender context.
+            - !If
+              - GrantSandboxRecipients
+              - Effect: Allow
+                Action: ses:SendEmail
+                Resource: !Sub 'arn:${AWS::Partition}:ses:${AWS::Region}:${AWS::AccountId}:identity/*@*'
+                Condition:
+                  StringEqualsIfExists: {'ses:FromAddress': !Ref SesFrom}
+                  'ForAllValues:StringLike':
+                    'ses:Recipients': ['*@*']
               - !Ref AWS::NoValue
       Events:
         Messages:

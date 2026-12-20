@@ -1,0 +1,5 @@
+ui/node_modules/
+ui/dist/
+*.zip
+__pycache__/
+.pytest_cache/

@@ -91,3 +91,11 @@ Demo DEV theo thứ tự **luồng thành công → gửi lặp → lỗi DLQ**,
 [Bảng đầu vào Pricing Calculator](docs/DAU_VAO_PRICING_CALCULATOR.csv) dùng giả định quy mô từ proposal v4. Điền các phần chưa có bằng CloudWatch và Billing được phép truy cập, nhập vào AWS Pricing Calculator với Region Singapore, tính riêng DEV và INT, ghi rõ kỳ đo và điều kiện credits. Trường trống là số liệu cần thu thập. [AWS Pricing Calculator](https://calculator.aws/) · [Nội dung bản tin và quy tắc](docs/QUY_TAC_ROBUSTA.md)
 
 Cleanup sau khi nhóm duyệt. Phối hợp TV2 tắt lịch/producer, tắt polling, xem còn message nào cần giữ và lưu minh chứng. Chạy `sam delete` cho đúng stack TV4, account và region. Kiểm queue/DLQ, bảng DynamoDB, log group, Lambda mapping, SNS, alarms và budget do stack tạo. Kiểm bucket artifact hoặc identity SES tạo ngoài stack rồi chỉ xóa những tài nguyên thuộc riêng TV4 được nhóm duyệt. Giữ các tài nguyên dùng chung hoặc còn bên sử dụng.
+
+### SES Sandbox và triển khai lại INT
+
+Ở chế độ live, quyền ses:SendEmail của worker bao gồm địa chỉ gửi cấu hình sẵn và các ARN email identity/*@* trong cùng tài khoản và Region. SES có thể kiểm tra tài nguyên người nhận mà không kèm thông tin người gửi. Nếu có ses:FromAddress, giá trị phải trùng SesFrom. Quy tắc này không cấp quyền thay đổi IAM cho Admin. SES Sandbox vẫn yêu cầu xác minh địa chỉ. Trong Admin, kiểm tra SES, xác nhận sự đồng ý và bật đăng ký. Nếu lưu tạm dừng trước khi xác minh thì cần bật lại sau đó. Không cần cập nhật IAM theo từng email.
+
+Khi triển khai lại INT, giữ SesFrom, SesIdentity, SendMode=live, Phase=worker, EnablePolling=true, Environment=int, UseFixtures=false và hai bảng INT thực tế. Stack cũ có thông số dry-run nên cần đối chiếu với Lambda đang chạy. Chính sách trực tiếp AgriPulseIntLiveSes đã được cập nhật trên role hiện tại. Khi stack quản lý đầy đủ quyền tương đương, kiểm tra chính sách trùng trước khi dọn dẹp.
+
+CloudWatch ghi ses_send_error với mã lỗi, HTTP, loại tài nguyên và request ID. Với sự kiện cần giới hạn đích, trường targetSubscriptionId ở cấp cao nhất là phần sau SUB# của khóa đăng ký. Khi có trường này, worker chỉ tra cứu đúng đăng ký đó và vẫn kiểm tra sự đồng ý, trạng thái và hạn dữ liệu. Bỏ trường này sẽ dùng danh sách theo vùng như trước. Không gửi lại bản ghi SENT, SENDING hoặc UNKNOWN khi chưa đối soát.
